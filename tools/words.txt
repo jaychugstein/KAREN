@@ -1,0 +1,48 @@
+ZOMBIE zombie|undead|walking dead|=dead
+ZKITTEN zombie kitten|zombie kitty|zombie cat|zombie kittens
+CATS cat|kitten|kitty|kitties|meow|feline|=puss|=pussy|tabby|whisker|purr
+LOVER lover|lovers|=love|loves|=luv
+NCATS lover of|lover of 5|cats lover|cat lover|loves cats|love cats|5 cats|five cats
+DOG =dog|=dogs|doggo|doggy|puppy|pupper|=pup|woof|bark|=k9|labrador|retriever|husky|poodle|beagle|pug|corgi
+PETS ferret|hamster|gerbil|guinea|bunny|rabbit|=bird|parrot|budgie|goldfish|=fish|turtle|lizard|snake|gecko|chicken|=hen|=hens|goat|=horse|=pony|=llama|alpaca
+GHOST ghost|haunted|spook|spooky|=boo|phantom|poltergeist|spirit|demon|=666|satan|witch|vampire|dracula|=hex|creepy|cemetery|grave
+PINEAPPLE wifi pineapple|pineapple
+SPY fbi|surveillance|=van|police|=cia|=nsa|=csis|=rcmp|=opp|undercover|agent|spy|spies|secret|government|federal|wiretap
+VIRUS virus|malware|trojan|hack|hacker|hacked|pwned|=hax|=1337|=leet|=l33t|keylog|botnet|infected
+GETOWN get your own|get off|=not your|=no free|no wifi|=go away|stay away|=mine|=private|=keep out|stop stealing|stop using|hands off|=nope|=denied
+PASSWORD password|=pass|passwd|=pw|=pwd|is 1234|=12345|abc123|=free|free wifi|freewifi|=open|=public|wide open
+GUEST =guest|guests|=visitor|visitors
+FIVEG 5g|=5ghz|_5g|-5g|5 ghz
+EXT _ext|=ext|extender|repeater|booster
+ISP =bell|bell-|bell_|hitron|rogers|=telus|cogeco|=shaw|=fizz|virgin|teksavvy|=eastlink|xplore|xplornet|starlink|=koodo|=freedom|=videotron|sasktel
+BRAND netgear|linksys|tp-link|tplink|=asus|=dlink|d-link|belkin|=eero|=orbi|ubiquiti|=unifi|=arris|technicolor|sagemcom|=huawei|=zte|=tenda|xfinity|=nest|google wifi|=airport|=deco|=mikrotik
+PRINTER hp-print|hp print|=hp|deskjet|laserjet|officejet|envy|=canon|=epson|=brother|=xerox|=lexmark|=printer|=print|direct-
+TV =tv|smarttv|smart tv|samsung tv|=lg|=lgtv|=bravia|=vizio|=hisense|=tcl|roku|firetv|fire tv|=fire stick|firestick|chromecast|apple tv|appletv|android tv|androidtv|=shield|=sonos beam
+IPHONE iphone|=ios|apple watch|=apple|ipad|macbook|=imac|=mac|=mbp|airpod
+ANDROID galaxy|=pixel|=android|=moto|motorola|oneplus|=xiaomi|=redmi|=oppo|=nokia|=huawei|=sm-|=s23|=s24|=s25|=s26|=a54
+BUDS airpods|=buds|earbuds|galaxy buds|pixel buds|=beats|powerbeats|=jbl|=bose|=sony wh|wh-1000|wf-1000|skullcandy|jabra|=soundcore|=anker|=headphones|headset|earbud|=nothing ear
+WATCH watch|=fitbit|garmin|=whoop|=oura|=amazfit|=mi band|miband|galaxy fit|=charge 5|=charge 6|=versa|=sense
+CAR tesla|=ford|f-150|f150|toyota|=honda|chevy|chevrolet|=gmc|=dodge|=ram|=jeep|hyundai|=kia|nissan|subaru|=vw|volkswagen|=bmw|=audi|mercedes|=benz|=mazda|=lexus|=acura|=volvo|=rivian|=polestar|carplay|android auto|=my car|=car|=truck|uconnect|sync|=syncup|mylink|=onstar|=bluelink
+SPEAKER sonos|=echo|alexa|=dot|google home|nest mini|nest audio|nest hub|homepod|=speaker|=boom|ultimate ears|=ue boom|=marshall|=soundbar
+CAMERA =ring|doorbell|=camera|=cam|=wyze|=arlo|=blink|=eufy|=nest cam|=reolink|=simplisafe|=adt|=alarm|security|=cctv|=nvr|=dvr|ipcam|ip cam
+CONSOLE xbox|playstation|=ps4|=ps5|=psn|=switch|nintendo|=steam deck|steamdeck|=gamer|gaming|=game|=games|=controller|=dualsense|=joy-con|joycon|=wii|=quest|=oculus|meta quest
+VR =vr|=virtual|=meta|=oculus
+FAMILY =mom|=mum|mommy|mama|=dad|daddy|papa|=kids|=kid|=family|famil|grandma|grandpa|nana|=nan|granny|gramma|=baby|=babies|=twins|=sons|daughter|=bros|=sister|=bro|=fam|household
+HOME =home|=house|=casa|=hood|=crib|=pad|=den|=castle|=manor|=palace|=villa|=mansion|=shack|=cabin|=lodge
+WATER cottage|=lake|=bay|=beach|=dock|marina|=boat|=boats|=water|waterfront|=shore|=island|=cove|=cabin
+LOCAL =village|=street|=avenue|=drive|=lane|=road|=court|=crescent|=hill|=town|=county
+CANADA =eh|canada|canadian|=canuck|maple|=moose|=loon|=beaver|=toque|poutine|=timmies|tim horton|timhortons|double double|=hoser|=north|=true north
+HOCKEY leafs|maple leafs|=habs|canadiens|=jets|oilers|canucks|senators|=sens|=flames|=bruins|=rangers|=hockey|=nhl|stanley|=puck|=rink|raptors|blue jays|bluejays|=jays|argos|=cfl|=nfl|=nba|=mlb
+BEER =beer|=beers|=brew|=wine|=vodka|=rum|=whisky|whiskey|=tequila|=booze|=drunk|=party|partying|=keg|=shots|=bar|=pub|=lager|=ale|=ipa|=cider|=boozy|=cheers|=margarita|=martini|=sangria
+FOOD pizza|=taco|tacos|burger|bacon|cheese|=fries|donut|doughnut|=coffee|=tea|=cake|cookie|nacho|=wings|=bbq|barbecue|=grill|sushi|=pasta|noodle|=snack|=snacks|=food|=foodie|=chef|=hungry|=yum|=cookies|=pie
+GOD =god|jesus|christ|=bless|blessed|=pray|prayer|=church|=amen|=holy|=faith|=angel|=angels|heaven|=bible|=psalm|=lord
+ALIEN alien|aliens|=ufo|=mars|martian|=space|spaceship|starship|=nasa|galaxy far|=area 51|area51|=et|=cosmic|=planet|=orbit|mothership|=rocket|=moon
+NERD =lan|ping|=ip|router|=byte|=bytes|=mbps|=bandwidth|=ethernet|=wan|=dns|=packet|=modem|=network|=bit|=bits|=http|=www|=dot com|=404|=router|=pings|=tcp
+PUN pretty fly|=fly for|wu tang|wu-tang|lan before time|bill wi|abraham linksys|hotspot|=hot spot|=tell my|=it hurts|=drop it|lord of the|silence of the|loading|=searching|=connecting|=no internet|=no signal|=out of order|=broken
+HOTSPOT iphone (|android (|=hotspot|personal hotspot|=mobile|=phone|cellphone|=cell|=my phone|=hotspot
+NEIGHBOUR =neighbour|=neighbor|neighbours|neighbors|next door|=upstairs|=downstairs|=apt|=unit|=suite|apartment|=condo|=basement|=flat
+MONEY =cheap|=broke|=poor|=rich|=money|=cash|=bank|=loan|=bills|=debt|=millionaire|=billionaire|=paycheck|=dollar|=bucks|=coins|=crypto|bitcoin|=btc|=doge
+FANTASY =ninja|=pirate|=viking|=wizard|=dragon|=unicorn|=jedi|=sith|=hobbit|=gandalf|=batman|=superman|=marvel|=avenger|=hulk|=thor|=yoda|=vader|=zelda|=mario|=pokemon|=pikachu|=potter|hogwarts|=muggle
+INSULT =stupid|=dumb|=idiot|=sucks|=hate|=ugly|=loser|=shut up|=stfu|=wtf|=lol|=lmao|=omg|=bruh|=yolo|=sus|=noob
+COUPLE =sexy|=hot|=babe|=baby|=honey|=sweetie|=darling|=cutie|=hottie|=kiss|=xoxo|=romance|=romantic|=bae|=wifey|=hubby|=husband|=wife|=boyfriend|=girlfriend|=bf|=gf|=married|=wedding|=fiance|=fiancee|=engaged|=couple|=mr|=mrs
+WORK =work|=office|=business|=corp|=inc|=ltd|=llc|=company|=consulting|=solutions|=services|=studio|=llp|=industries|=enterprises|=shop|=store|=salon|=clinic|=dental|=law|=realty|=contracting|=construction|=plumbing|=electric|=roofing|=landscaping

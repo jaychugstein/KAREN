@@ -1,0 +1,9 @@
+// switch her off, change the street a little, switch her back on
+#include "street.h"
+void snd(int a,int b,int c,int d,int e,int f){(void)a;(void)b;(void)c;(void)d;(void)e;(void)f;}
+static int isnew(const char *t){ return strstr(t,"last t")||strstr(t,"Since last")||strstr(t,"since")||strstr(t,"now")||strstr(t,"before"); }
+int main(void) { brain_init(); (void)isnew; K.nwas = 0; brain_reset(5); talk_reset(); K.now = 1000; street(99); brain_think(60000); printf("notes changed %d, houses in notes %d, again %d\n", brain_notes(), K.nkeep, brain_notes()); gossip_t g;
+ for (int round = 0; round < 2; round++) { memcpy(K.was, K.keep, sizeof K.was); K.nwas = K.nkeep; brain_reset(6 + round); talk_reset(); K.now = 1000; street(99); if (round) { uint8_t b[6], m[6]; mac_(b, oui_of(ST[4].maker), 0x100000 + 4 * 0x3000); mac_(m, oui_of(M_LG), 0x777777); brain_sta(b, m, -60, 0); mac_(b, oui_of(ST[0].maker), 0x100000); mac_(m, oui_of(M_SAMSUNG), 0x777778); brain_sta(b, m, -60, 0); K.h[7].name[0] = 0; }
+  int ev = 0; if (round) { for (int i = 0; i < K.nwas; i++) if (!strcmp(K.was[i].name, "linksys")) { strcpy(K.was[i].name, "Party Palace"); K.was[i].hash = 77; } uint8_t b[6]; mac_(b, oui_of(ST[6].maker), 0x100000 + 6 * 0x3000); K.nh = 0; K.ns = 0; street(99); uint8_t m[6]; mac_(b, oui_of(ST[4].maker), 0x100000 + 4 * 0x3000); mac_(m, oui_of(M_LG), 0x777777); brain_sta(b, m, -60, 0); mac_(b, oui_of(ST[0].maker), 0x100000); mac_(m, oui_of(M_SAMSUNG), 0x777778); brain_sta(b, m, -60, 0); }
+  for (int i = 0; i < 30; i++) { brain_think(K.now + 20000); if (talk_event(&g)) { ev++; printf("round %d: [%s] %s\n", round, g.tag, g.t); } } printf("round %d had %d pieces of news\n", round, ev); }
+ printf("notes are %zu bytes\n", sizeof(past_t) * PASTS); brain_forget(); printf("after forgetting: %d\n", K.nkeep); }
