@@ -10,8 +10,8 @@
 #define ZNODES 48
 typedef struct {
     char name[33], who[14], mate[14], sur[16]; uint32_t hash, first, listened; uint8_t bssid[10][6], nap, chans[10]; char aka[33]; uint8_t boxes; bool washere, away, named; uint8_t turns; uint32_t back, back0; int8_t rssi, peak; uint32_t seen;
-    uint8_t gen, width, util, maker, sec, isp; bool g24, g5, hidden, twin, guest, fake, dflt, emoji, ext, mine, known, late, firstname, hotspot; int16_t num; uint64_t words;
-    uint8_t n[KINDS], devs, topmaker[KINDS]; uint8_t speed, tier, wealth, persona; int16_t money; uint8_t talked; uint32_t lastph, burst0; uint8_t burst, told; uint8_t zb, zbs, hue; bool thread; uint16_t interest; int8_t past; bool renamed, toldpast, toldnew; uint64_t toldk; char model[28], box[34]; uint16_t year, price; bool six, boxsure; uint32_t heard; uint32_t up, upat; char cc[2]; uint8_t stas, ss, said; bool tkip; uint8_t ph7, ph6, ph5;
+    uint8_t gen, width, util, maker, sec, isp, wisp; bool smodel, g24, g5, hidden, twin, guest, fake, dflt, emoji, ext, mine, known, late, firstname, hotspot; int16_t num; uint64_t words;
+    uint8_t n[KINDS], devs, topmaker[KINDS]; uint8_t speed, tier, wealth, rich, persona; int16_t money; uint8_t talked; uint32_t lastph, burst0; uint8_t burst, told; uint8_t zb, zbs, hue; bool thread; uint16_t interest; int8_t past; bool renamed, toldpast, toldnew; uint64_t toldk; char model[28], box[34]; uint16_t year, price; bool six, boxsure; uint32_t heard; uint32_t up, upat; char cc[2]; uint8_t stas, ss, said; bool tkip; uint8_t ph7, ph6, ph5;
 } house_t;
 // what she remembers about a house from the last times: its name, what was in it, how good its router was. no times, no phones, and nothing about who was in
 #define PASTS 64
@@ -52,7 +52,7 @@ void brain_forget(void);               // tears them all up
 void brain_mine(int h);                // that one's yours
 
 enum { MOOD_SMUG, MOOD_TALK, MOOD_MAD, MOOD_GASP, MOOD_LAUGH, MOOD_SIDE, MOOD_SAD };
-typedef struct { char t[460]; int who, vs; uint8_t mood; uint16_t cat; char tag[34]; } gossip_t;      // \f in the text starts a fresh bubble
+typedef struct { char t[460]; int who, vs; uint8_t mood, wink; uint16_t cat; char tag[34]; } gossip_t;      // \f in the text starts a fresh bubble. wink: one of her cheeky ones
 void talk_reset(void);
 bool talk_busy(void);                  // she's in the middle of a house
 bool talk_cut(void);                   // she's just turned to a new one. says so once

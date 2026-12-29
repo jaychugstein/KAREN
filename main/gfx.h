@@ -36,5 +36,5 @@ int  Twn(const char *s,int n);
 int  Tm(const char *s,int cx,int y,int c);
 // Karen herself
 typedef struct{int8_t lookx,looky;uint8_t eyes,brow,mouth,hand;}face_t;
-enum{EYE_OPEN,EYE_SHUT,EYE_NARROW,EYE_WIDE,EYE_SIDE}; enum{BROW_FLAT,BROW_UP,BROW_MAD,BROW_ONE,BROW_SAD}; enum{MO_SMIRK,MO_SHUT,MO_A,MO_O,MO_E,MO_FROWN,MO_GRIN,MO_GASP};
+enum{EYE_OPEN,EYE_SHUT,EYE_NARROW,EYE_WIDE,EYE_SIDE,EYE_WINK}; enum{BROW_FLAT,BROW_UP,BROW_MAD,BROW_ONE,BROW_SAD}; enum{MO_SMIRK,MO_SHUT,MO_A,MO_O,MO_E,MO_FROWN,MO_GRIN,MO_GASP};
 void karen(int x,int y,const face_t *f);

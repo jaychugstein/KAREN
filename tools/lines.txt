@@ -8,22 +8,28 @@
 {N}. That cat got its name on the Wi-Fi. The CAT did. I had to go to court to get my name on a house.
 #K_LOVER
 {N}. A lover. Keep it in the house. I'm trying to eat.
-{N}. Nobody who says they're a lover on the Wi-Fi is any good at it. I've been married three times. I've done the research.
+~{N}. Nobody who says they're a lover on the Wi-Fi is any good at it. I've been married three times. I've done the research.
+~{N}. A lover, on the Wi-Fi. If you were any good at it you'd be busy, not naming routers.
 #K_NCATS
 {N}. {K} cats. {K}! That's not love, that's a smell.
 {N}. After {K} cats you don't own a couch. You own a scratching post with a REMOTE on it.
 {N}. {K} cats, and I'll bet you every one of them has filed a complaint.
 #K_DOG
 {N}. They named it after the dog. The dog's the only one over there with a personality, so, FAIR.
+{N}. Named after the dog, I'd bet. The dog has a Wi-Fi name and I don't even have a birthday card.
+~{N}. A dog's name, out loud, for the whole street. That dog gets more attention than I ever did. And it licks itself.
 #K_PETS
 {N}. An animal in the Wi-Fi name. Is it licensed? I'm asking. I'm asking the city.
 #K_GHOST
 {N}. Oh, spooky. It's haunted. By WHAT, bad decisions?
+~{N}. Haunted. The ghost is probably the only one getting into that bedroom.
 #K_PINEAPPLE
-{N}. A pineapple. That means one of two things, and either way I'm keeping my curtains OPEN.
+~{N}. A pineapple. That means one of two things, and either way I'm keeping my curtains OPEN.
+~{N}. A pineapple. Upside down, I bet. If you know, you know, and I KNOW, and I've written to the city.
 #K_SPY
 {N}. Ooh, a spy van. Real original. I've got a REAL surveillance operation over here, with a chair, and I don't brag about it.
 {N}. If you're really the government, I've got a list of names. It's alphabetical. It has photos. Knock twice.
+~{N}. A spy van. If you're watching me, sweetie, at least get my good side. I've got a reputation. I've worked HARD for it.
 #K_VIRUS
 {N}. They think that'll scare people off their Wi-Fi. I've eaten Doug's meatloaf. I don't scare.
 #K_GETOWN
@@ -33,10 +39,13 @@
 {N}. "Password". In the NAME. That's somebody who writes their PIN on the card and then loses the card.
 #K_GUEST
 {N}. A Wi-Fi just for guests. I've never been a guest. I've been a witness.
+~{N}. A guest Wi-Fi. Easy access for visitors. I've known women like that. I've been CALLED a woman like that. By Tiffany. She'd know.
 #K_FIVEG
 {N}. They put "5G" in the name so we'd all know there's two. Congratulations. I have two kidneys, I don't put it on a sign.
+~{N}. Two bands, a fast one and a slow one, so they can pick depending on the mood. Kyle only had the one speed.
 #K_EXT
 {N}. That's an extender. The Wi-Fi couldn't make it down the hall and honestly, I've seen the hall. I GET it.
+~{N}. An extender. The Wi-Fi couldn't reach on its own. Doug couldn't reach either, and he would NOT ask for directions.
 #K_ISP
 {N}. The installer named their Wi-Fi. A STRANGER named their Wi-Fi. He was there nine minutes and he's the most creative person who's ever been in that house.
 #K_BRAND
@@ -55,6 +64,7 @@
 {N}. A watch. It told me its name before it told me the TIME.
 #K_CAR
 {N}. A car. In the Wi-Fi name. That's a man in driving gloves. In a DRIVEWAY.
+~{N}. A car in the Wi-Fi name. Doug would have named ours after his slot cars. He got the slot cars. I got the car. Guess who's driving.
 #K_SPEAKER
 {N}. A speaker. If it plays one more song with the word "summer" in it I'm calling the army.
 #K_CAMERA
@@ -78,31 +88,61 @@
 {N}. They named it after a team. The team doesn't know they exist. I've been in that marriage.
 #K_BEER
 {N}. Booze in the Wi-Fi name. At least they're honest. I respect it. I've written it DOWN, but I respect it.
+~{N}. Booze in the Wi-Fi name. That's a house where the ceiling fan has seen THINGS.
 #K_FOOD
 {N}. FOOD. In the Wi-Fi name. Now I'm hungry and I'm angry and you did both.
+~{N}. Food in the Wi-Fi name. They named it after the thing that gets them excited at night. It's a sandwich. It's always a sandwich.
 #K_GOD
 {N}. A holy Wi-Fi. Good. Because somebody over there needs FORGIVING for that music.
 #K_ALIEN
 {N}. Aliens. If they come down here looking for intelligent life, I'm the only one home.
 #K_NERD
 {N}. A nerd joke. I had to look it up. It STILL wasn't funny, and now I know something I don't want to.
+~{N}. A nerd name. I'd ask about their bandwidth, but I'd hate to make them blush.
 #K_PUN
 {N}. A PUN. They laughed at that by themselves in a hallway, with a router, and nobody came.
 {N}. That joke's been going around since 2009. It's tired. It wants to go home.
 #K_HOTSPOT
 {N}. That's somebody's PHONE. Pay your internet bill! I'm not judging! I'm announcing!
+~{N}. A phone, sharing its internet with anybody nearby. A hot spot. That's what Richard called his assistant. I called her something else.
 #K_NEIGHBOUR
 {N}. "Neighbour". We're ALL neighbours, sweetie. That's what's wrong with the place.
 #K_MONEY
 {N}. Money in the name. People with money don't put it on the Wi-Fi. They put it in a prenup.
 #K_FANTASY
 {N}. Wizards. Dragons. Whatever it is. That person owns a CAPE. That person has worn it to the bank.
+~{N}. A wizard. On the Wi-Fi. Let me guess. He waves his wand around and nothing happens. I married that. Eleven years. His name was Doug.
 #K_INSULT
 {N}. Charming. I've been called worse by better, and I married THREE of them.
 #K_COUPLE
 {N}. A cute couple name. Somebody's getting that Wi-Fi in the settlement.
+~{N}. A sexy little couple name. Give it a year. The sexy goes first. Then the password. Then the HOUSE.
 #K_WORK
 {N}. A BUSINESS. On a residential street. Oh, you've made my whole week. Where's my bylaw phone?
+#K_BUILDING
+{N}. The building Wi-Fi. Free for every resident, and every resident is on it at once. That's not internet, sweetie. That's a group chat with a password.
+{N}. Somebody named their Wi-Fi after the building. Like the building ASKED. The building wants you to stop leaving your bike in the hall.
+{N}. A lobby name. I've been in that lobby more than the security guard. I've read every notice. I've corrected the spelling on four.
+#K_WALLS
+{N}. A note to a neighbour, on the Wi-Fi. Passive aggressive. I respect it. I invented it, but I respect it.
+{N}. They put a noise complaint in the Wi-Fi name. Sweetie, I've got a binder for that. The Wi-Fi is for AMATEURS.
+{N}. "We can hear you." Of course you can. Those walls are made of paper and good intentions. They can hear what the people next door had for dinner. Twice.
+{N}. Somebody's mad about stomping. I know who's stomping. I've known for months. I'm saving it.
+#K_PENTHOUSE
+{N}. The penthouse. Or a person who WANTS you to think it's the penthouse. I've been up there. The view's nice. The people are fourth floor at best.
+~{N}. Top floor. They love telling people they're on top. Every man I married said the same thing. None of them stayed up there.
+#K_SMOKE
+{N}. Smoke in the Wi-Fi name. I don't need it in the Wi-Fi. I've got it in my CURTAINS.
+~{N}. A balcony name. They go out there every night. I know, because I'm on my porch every night too. Mine's for the fresh air. Theirs is for the OTHER thing.
+#K_YARD
+{N}. Named after the yard. Look at you, with dirt of your own. I've got a geranium in a pot and a lot of opinions.
+~{N}. A shed in the Wi-Fi name. A man with a shed is a man with a secret. Doug had a shed. Doug had slot cars in it.
+#K_MINER
+{N}. That's a bitcoin miner. A little box doing sums all day, hoping to win money it'll never see. I was married to that. Doug called it "investing".
+{N} is mining bitcoin. Their power bill must look like a phone number. They'll make eleven cents by Easter.
+~{N} has a bitcoin miner running hot day and night. Hot, noisy and it never pays off. That's my second marriage, in a box.
+{N}. A miner. They heat the whole place with it and call it a strategy. I call it a very expensive space heater with opinions.
+A bitcoin miner at {N}. Somebody watched one video and now the lights dim when it gets going. I've written it down. I've written down the dimming.
 #CATS
 Cat people. They're one bad week away from a second litter box in the living room.
 A cat person. That's a whole life spent apologizing to something that hates you. I had three of those. I DIVORCED them.
@@ -115,11 +155,14 @@ There's something out there on Bluetooth and it won't say whose it is. I'll WAIT
 Somebody HID their Wi-Fi name. From me. You can't hide from me! I found Richard's second phone and he had it in a third phone!
 A network with no name. Innocent people have names. I'm putting you down as GUILTY and we can work backwards.
 They hid the name but the signal's still there. That's like hiding behind a lamp. I can see your FEET, sweetie.
+~A network with no name. Playing hard to get. Sweetie, I INVENTED hard to get. I'm still hard to get. Ask anybody. Nobody's tried.
 #OWNER
 There's a gadget here that says it belongs to {O}. Hello, {O}! You put your name on it like a kid's mittens!
 "{O}". It's right there in the gadget's name. I didn't snoop. I can READ.
 #NUM
 {N}. Why {K}? What happened {K} times? I'm going to assume it was ARRESTS until somebody tells me different.
+{N}. The number {K}. Is that the house? The kids? The husbands? I'm at three. I'm not judging. Yet.
+~{N}. {K}. A number in a Wi-Fi name always means something. Usually a birthday. Sometimes a score. I'd like to know which.
 #BLEAPPLE
 There's an Apple thing nearby that won't say whose it is. Typical. Too good to INTRODUCE itself.
 #CLOSE
@@ -134,6 +177,9 @@ I can barely hear {N} from here. Speak up! How am I supposed to hate you properl
 {W} houses. I've got a page on every one of them. Some have TABS.
 {C} signals in the air and every one of them is somebody not thinking about ME.
 {Y} gadgets. {W} houses. Zero thank you notes. I've done the math and the math is rude.
+{W} neighbours. {Y} gadgets. {P} phones. And I'm the one they call nosy. I'm not nosy. I'm THOROUGH.
+I've counted {Y} gadgets around here. Doug couldn't count past his own fingers, and he used most of those to point at me.
+~{Y} gadgets out there and not one of them has ever turned ME on. Story of my life, sweetie.
 #SELF
 I'm not nosey. I'm informed. There's a difference, and the difference is a binder.
 I'm the president of the neighbourhood association. Was there a vote? There was a clipboard.
@@ -144,9 +190,15 @@ I asked for the manager of the whole street. They said there isn't one. So I mad
 I wrote a letter to the editor. He wrote back. He asked me to stop. I FRAMED it.
 I once returned a Christmas tree. In January. With the needles in a bag. I got store credit.
 I don't have enemies. I have a waiting list.
+~I don't gossip. I share information with people who deserve to be disappointed.
+~I'm not single. I'm between lawyers.
+~I wear lipstick to take the garbage out. You never know who's watching. I do. I know exactly who's watching. It's me.
+~Men on this street cross the road when they see me coming. I like to think it's because they can't handle it. I KNOW it's because they can't handle it.
+~I've still got it. I keep it in the car. The real car. Doug got the slot cars.
 #NEWONE
 NEW one! {N}! I didn't approve this. There's a form. I made a form.
 {N}? Who's {N}? Where did THEY come from? Nobody move.
+~{N}! A new one! Fresh on the street. Ooh. I'm going to break you in GENTLY.
 #NOBODY
 Nobody. Not ONE network. Who am I supposed to be better than?
 It's silent out there. This is what it was like being married to Richard.
@@ -154,65 +206,96 @@ It's silent out there. This is what it was like being married to Richard.
 HEY! I just had this hair set! Do you know what this costs? In coupons?
 Shake me again and I'll tell the neighbours what's on YOUR Wi-Fi.
 PUT me down! I want your name! I want your manager's name!
+Easy! EASY! Shake me like that and you'd better be planning to marry me. I've done it three times. I know the warning signs.
 #DEFAULT
 {N}. That's the name off the sticker. They had one chance to be interesting and they said "no thank you".
 {N} never changed the factory name. That's a person who eats plain toast and calls it a night.
 {N}. The box came with that name and they just TOOK it, like a hostage. Stand up for yourself! Type a word!
 Somebody looked at "{N}" and thought "yes, that's me". And you know what? It is.
+~{N}. Factory settings. Never changed a thing. Never tried anything NEW. That's the same Tuesday night in that house every night of the week, lights off, socks on.
 #BELL
 {N} is with Bell. I was with Bell. I was on hold so long I had a birthday. They didn't sing.
 Bell at {N}. They pay all that money for the privilege of being ignored. I could ignore them for HALF.
+~Bell at {N}. You wait around all day for them and they never come. I'm talking about the technician. Mostly.
 #SLOWER
 {N}'s Wi-Fi is slower than {M}'s. I'm telling you because I already told {M}. Loudly. Through the wall.
 If {N}'s Wi-Fi and {M}'s Wi-Fi had a race, {N}'s would stop to tie its shoe. In the DRIVEWAY.
+~{N}'s Wi-Fi is slower than {M}'s. Some people like it slow. Not when it's the INTERNET.
 #OLD
 {N} has old, slow Wi-Fi. I've seen better technology at a YARD sale. Under the table. In the free box.
 That router at {N} should be in a home. With a blanket. Somebody should visit it on Sundays.
+~{N} has old, slow Wi-Fi. Takes a while to get going and needs a nap after. I know the type. I was married to the type for eleven years.
 #NEW6
 {N} has the good new Wi-Fi. They'll spend it on that but they won't spend FIVE minutes saying hello to me.
 {N} went out and got the fancy Wi-Fi. For what? To be boring FASTER?
+{N} upgraded to the newer Wi-Fi. New Wi-Fi, same lawn chairs. Priorities.
+~{N} has the new, fast Wi-Fi. Everything at that house is new and fast except the man of the house.
 #OPEN
 No password at {N}. None. That's not friendly, that's a door hanging off. Have some self respect.
 {N} left the Wi-Fi wide open. A raccoon could be on there. A raccoon could be doing its taxes.
+~No password at {N}. Easy. I'd say loose, but I'm a lady. Mostly.
+~{N} has no lock at all. Anybody can just slip right in. That's not Wi-Fi, sweetie, that's a REPUTATION.
+~Wide open at {N}. No password, no shame. I dated a man like that. Once. Well. It was a long weekend.
 #WEP
 {N} is using a lock from 1999. A child could open it. A child with a fever. Asleep.
+~{N} has a lock from 1999. That's like protection from 1999. You do NOT want to know what gets through.
 #WPA3
 {N} has the strongest Wi-Fi lock money can buy. For WHAT? Nobody wants your chicken photos, {F}.
+~{N} has the strongest lock there is. Nobody's getting in there, {F}. I could have told you that from the haircut.
 #DISGUISE
 {N} is dressed up as a gadget. That's not a gadget. That's Wi-Fi in a fake moustache, and I've divorced better liars.
 {N}. Oh, PLEASE. That's somebody's internet pretending to be something else, and they think I'm stupid. Me! I read the instructions on shampoo!
+{N} is pretending to be something else. A fake name on a real router. I've seen better disguises at the Legion hall.
 #TVS
 {K} TVs at {N}. {K}! That's one for every person they're avoiding.
 {N} has {K} TVs. What are they LOOKING at? There isn't that much to look at! I ran out in 2011!
 {K} TVs at {N}. That's not a home, that's the back wall of a Best Buy with a toilet.
 I count {K} TVs at {N}. {K}. And you know not one of them has ever been dusted.
+~{K} TVs at {N}. Somebody over there is making up for something, and I don't think it's the TVs.
+~{N} has {K} TVs. Doug had one, and he couldn't work THAT either. He kept pressing the wrong button and asking me if it was on.
+~{K} TVs at {N}. A screen in every room and I'd bet not one of them has seen any ACTION since the box came off.
+~{K} TVs at {N}. One of them's in the bedroom. I'd bet my alimony. That's where romance goes to watch reruns.
 #GADGETS
 {N} has {K} gadgets on the Wi-Fi. {K}! You could heat a school. And I bet you nobody over there can find a pen.
 {K} things on {N}'s Wi-Fi. That router is a single mother with {K} kids.
 {K} gadgets at {N}. What do they all do? I have a kettle and a GRUDGE and I get through my whole day.
+~{K} gadgets at {N}. That router's been passed around more than Richard's assistant.
 #ONEGADGET
 One gadget at {N}. One. I've seen more life in a waiting room.
+~One gadget at {N}. Just the one. Well, one that talks to the Wi-Fi. A woman's allowed her privacy.
 #CONSOLES
 {N} has a {A}. Somebody over there says "one more game" and somebody else over there is packing a bag.
 A {A} at {N}. That's where the lawn mowing time went. I've seen the lawn.
+~{N} has a {A}. Three hours a night playing by themselves. That's what they call it. Playing ONLINE. By themselves. In the dark.
+~A {A} at {N}. All that time with a joystick and nobody over there has had a date since it came out.
+{N} has a {A}. That's a box that turns grown men into twelve-year-olds who won't come to dinner.
+~A {A} at {N}. Somebody over there is up till 3 a.m. with their hands all over a controller. Richard used to say it was "work".
 #PHONES
 {K} phones at {N}. {K} phones and not one of them has ever called to ask if I need anything. I need SEVERAL things.
 {N} has {K} phones on the go. Dinner over there is just thumbs.
 #REALPRINTER
 {N} has a {A}. Do you know who owns a printer? People who want you to come over and LOOK at the printer.
+{N} has a {A}. A real printer. Who prints anymore? Lawyers. And Doug, for his slot car magazine.
 #SMART
 {K} smart gadgets at {N}, and I'd bet my house not one of them is smart enough to tell {F} about that HAIRCUT.
 {N} has {K} smart things. The plugs are smart. The switches are smart. It has to come from SOMEWHERE, because it isn't the people.
+{K} smart gadgets at {N}. They can switch the lights off from their phone. Doug could never find the switch at all.
 #APPLES
 {K} Apple things at {N}. They'd buy a ROCK if it came in a white box. They'd buy the case for the rock.
 {N} is all Apple. {K} of them. You can't talk to those people. You can only wait for the BATTERY to die.
+~{K} Apple things at {N}. They'll trade in anything for the newest model. I know husbands like that. I WAS the trade in.
 #AMAZON
 {K} Alexas at {N}. They pay for a stranger to listen to them all day. I do that for NOTHING and I'm the "problem"?
+~{K} Alexas at {N}, listening to everything that goes on in there. Poor Alexa. Some things you can't unhear.
 #LAPTOPS
 {K} laptops at {N}. And if you ask any of them what they do for work you'll get a SHRUG and the word "projects".
+{K} laptops at {N}. Everybody's got a screen, nobody's got a conversation.
+~{K} laptops at {N}. Lids up all night. I know what goes on with lids up all night. I was married to Kyle.
 #TESLA
 {A} at {N}. They don't drive it. They BRING it up.
 {N} has a {A}. It parks itself. Good. Somebody over there should know how.
+~{A} at {N}. It drives itself. Doug had the slot car version. I got the real car in the divorce, and it is NOT a {A}, and I'm furious.
+~{A} at {N}. Fast, silent and it finishes the trip all by itself. Every man's dream. Something that does it without him.
 #MOST
 {N} has more gadgets than anybody out here. {K}. Do they get a prize? No. They get a file.
 #EVIDENCE
@@ -223,6 +306,7 @@ Put it together with me. {N} has {R}.
 #P_RETIREE
 A retiree. Bed at eight, up at five, already angry at a squirrel.
 Somebody who prints emails so they can throw them out properly.
+~A retiree. Bed at eight. Separate beds, I'd bet. I'd bet the HOUSE.
 #P_FAMILY
 A big family. Nobody over there has finished a sentence since the first one was born.
 A full house. One bathroom, ten opinions and every charger is MISSING.
@@ -230,9 +314,11 @@ A full house. One bathroom, ten opinions and every charger is MISSING.
 Teenagers. The fridge is empty, the Wi-Fi is full and everything is "not FAIR".
 #P_GAMER
 A gamer. The blinds are shut, the chair cost more than the bed, and vegetables are a rumour.
+A gamer house. The lights are off, the curtains are shut and somebody's yelling at a child in Ohio through a headset.
 #P_TV
 A couch person. That couch has a DENT in it. That dent has a dent.
 A TV family. The remote gets more hugs than the children.
+~A couch person. Same position every night, and it's all over in twenty two minutes plus ads.
 #P_NERD
 A nerd. They'll tell you about their router at a wedding. During the vows.
 A tech person. The lights have an app, the app has an update and they're sitting in the DARK.
@@ -241,12 +327,17 @@ Apple people. They'd marry the phone if it came in rose gold.
 Apple snobs. They paid extra for the CABLE and they'll do it again.
 #P_COUPLE
 Newlyweds, or close. Still laughing at each other's jokes. Disgusting. Give it time.
+~Newlyweds, or close. Still in the honeymoon part. Give it a year. Then it's socks, the news and separate blankets.
 #P_CAT
 A cat person. It's the cat's house. They just pay for it and get bitten.
+A cat house. Somebody over there has hair on every sweater they own and they've stopped noticing.
+~Cat people. They'll do anything for a little attention from something that ignores them. I've dated like that.
 #P_PARTY
 A party house. Loud, sticky and I have never ONCE been invited to complain in person.
 #P_WORK
 "Works from home". That's a nap with a keyboard.
+They work from home. Which means the router works harder than anybody in that house.
+~A work-from-home house. Pyjama bottoms, a nice shirt and the camera on from the neck UP. I know that trick. I invented that trick.
 #P_CHEAP
 A cheapskate. The kind who takes the ketchup packets AND the napkin holder.
 Cheap. They'd split a gumball.
@@ -254,6 +345,7 @@ Cheap. They'd split a gumball.
 Somebody hiding something. Honest people don't go to that much trouble, and I'll get it out of them if it takes me all YEAR.
 #P_ALONE
 All alone over there. By choice, I hope. Somebody else's choice, I bet.
+~On their own. Just them and a drawer full of batteries. I'm not judging. I buy in bulk too.
 #P_LOADED
 Rolling in it. Or drowning in debt. It looks the same from my window and I hate it the same.
 #P_NORMAL
@@ -261,18 +353,22 @@ Normal. Painfully normal. If they were a colour they'd be PRIMER.
 Average. I've had more excitement from a dial tone.
 #AW_TV
 Most TVs on the street. {N}, with {K}. Congratulations. Go OUTSIDE.
+~Most TVs on the street. {N}, with {K}. Somebody over there is making up for something, and it isn't the router.
 #AW_GADGET
 Most gadgets on the street. {N}, with {K}. {M} came second and I hope it STINGS.
 #AW_PHONE
 Most phones on the street. {N}, with {K}. And I'm still finding out about things from the AIR.
 #AW_SLOW
 Slowest Wi-Fi on the street. {N}. I'd email them the trophy but it wouldn't arrive.
+~Slowest Wi-Fi on the street. {N}. Long and slow is a compliment in some situations. Not this one.
 #AW_FAST
 Fastest Wi-Fi on the street. {N}. I hope it's lonely up there. I hope it's lonely and quick.
+~Fastest Wi-Fi on the street. {N}. Speed. Kyle would be proud. Kyle never lasted long enough to be proud of anything.
 #AW_OLD
 Oldest router on the street. {N}. It's not an antique, sweetie. It's a fire.
 #AW_OPEN
 Only house with no password. {N}. The prize is ME, telling everyone.
+~Only house with no password. {N}. The easy one. Every street has an easy one. It used to be me. Kidding. It was Tiffany.
 #AW_DEFAULT
 {K} houses never renamed the router. {K}! I've met more creative PARKING lots.
 #AW_CLOSE
@@ -283,35 +379,59 @@ Closest neighbour. {N}. I didn't choose this. I've ASKED to choose. There's no f
 Look at {N}. {R}. Tacky. Disgusting. What size is it? Is it still on sale?
 {N} gets {R}, and what do I get? A water bill. And I DISPUTED it.
 If {N} moves out, I've already put sticky notes on what I want. In my MIND. For now.
+~{N} has {R}. I'm not jealous. Jealous is for women who didn't get the house, the car AND the last word. I got all three.
 #RICH
 {N} is loaded. {R}. I counted it twice and then I bit a pillow.
 {N} has more money on the Wi-Fi than I got from three divorces. Three. I should have married the house.
 {R}. That's {N}. Nobody gets that by being nice. I've been nice twice and I got nothing.
 Big money at {N}. {R}. You'd think they could afford a personality.
+~{N} is loaded. {R}. Money like that buys anything. Except taste. And stamina. Richard never managed to buy either one.
 #POOR
 I listened to {N} for an expensive sound. ANY expensive sound. I heard a router and regret.
 {N} doesn't own one thing worth being jealous of. Do you know how INSULTING that is? I set aside the whole afternoon.
 There's nothing at {N}. It's a Wi-Fi signal wrapped around an echo.
 {N} is dragging down the value of my house, my street and my mood.
+~{N} has nothing worth having. Doug saved himself for marriage too, and the marriage was STILL disappointed.
 #TV_ONE
 One TV at {N}. One. So they all have to agree on something. I'd rather eat the REMOTE.
 {N} has a {G} TV. That's what's left on the shelf when you get to the sale late.
+~One {G} TV at {N}. A small one, I bet. They'll tell you it's the perfect size. They ALL say that.
+~{N} has one {G} TV. One. Doug had one TV and one move, and both of them happened on the couch.
 #TV_BIG
 There's a {K} inch TV around here. {K} inches! Who are you, the DRIVE-IN?
 {K} inches of TV in one of these houses, and I'll bet you it's showing something with a laugh track.
 Somebody out there has a {K} inch screen. I could watch it from my kitchen. I've tried. I need them to move a plant.
+~{K} inches. Richard told me he had {K} inches once. It was the TV. With Richard it was ALWAYS the TV.
+~Somebody out there has a {K} inch TV. My second husband said size doesn't matter. He said it a LOT. He said it like a man with a SMALL TV.
+~{K} inches of TV on this street. Doug had a nineteen inch with a dial. He called it "cozy". I called a lawyer.
+~A {K} inch screen. Kyle swore his was bigger. It wasn't. I measured. He cried. The TV didn't.
+~{K} inches. Nobody NEEDS {K} inches. I've been married three times, sweetie. I know what people need, and it's a lot less than they brag about.
+~There's a {K} inch TV out there and I'm not impressed. It's not the size, it's what you do with it, and they're watching GOLF.
+~{K} inches, hanging on a wall all day doing absolutely nothing. I was married to that. Twice.
+~A {K} inch TV. Big. Proud of it, too, I bet. The ones who brag about inches never have anything else going on. I've done the research. Three times.
+~A {K} inch TV, out here, for the whole world to see. Some men buy a big TV. Some men buy a sports car. Doug got the slot cars in the divorce. I got the real car. You do the math.
+There's a {K} inch screen around here. You don't buy {K} inches because you need it, sweetie. You buy it because somebody once LAUGHED.
+~{K} inches. I measured Kyle's TV once. Then I measured his patience. Both came up short.
+A {K} inch TV and I can't get a single person on this street to look ME in the eye for {K} seconds.
 #CHEAP_ROUTER
 {N} has a {B} router. That's from the bin by the cash register. That's an IMPULSE router.
 A {B} at {N}. They stood in that store, looked at all the good ones and said "I deserve LESS".
+~{N} has a {B} router. Cheap, small and it quits halfway through. I've dated that. Twice.
+{N} has a {B} router. It was on sale. It's ALWAYS on sale. There's a reason.
+~A {B} at {N}. Cheap and cheerful. Cheap, anyway. Like Doug's anniversary gifts.
 #MID_ROUTER
 A {B} router at {N}. The beige pants of routers. Nobody's ever pointed at it. Nobody ever will.
 {N} went with a {B}. They read one review, got tired and bought the one with the nice box.
+A {B} at {N}. It's not cheap, it's not posh. It's the router equivalent of saying "fine, thanks".
+~{N} has a {B}. Average, reliable and it never surprises you. My first marriage, in plastic.
 #POSH_ROUTER
 {N} has a {B}. Those aren't cheap. That's a router for people who need you to KNOW, and I hate that I know.
 {B} at {N}. It looks like a vase. They bought a VASE that does the internet, and I'm supposed to just sit here?
+~{N} has a {B}. Big, expensive and all for show. Richard had one just like it. A router, I mean. I MEAN a router.
 #ISP_ROUTER
 {N} uses the box the internet company gave them. You don't own that, {F}. You're RENTING a brick. For life.
 {N} has the free box. The FREE one. It came with the plan, like a toy in cereal, and it works about as well.
+~{N} has never upgraded the box the internet company gave them. They'd stay in a bad marriage too, {F}. I can tell. I stayed with Doug for eleven years.
 #STARLINK
 Starlink at {N}. They get their internet from space. They launched ROCKETS so {F} can look at pictures of a sandwich.
 #ROGERS
@@ -321,20 +441,30 @@ A Rogers house. I asked Rogers for the manager. Then HIS manager. I got so high 
 {N}'s Wi-Fi is so slow the ads give UP.
 You press play at {N} and then you raise a family.
 I've had colds move quicker than {N}'s Wi-Fi. I've had LAWSUITS move quicker.
+~{N}'s Wi-Fi takes forever to get going and then gives up halfway. Doug? Is that you?
+~{N} has slow Wi-Fi. Slow can be romantic. This isn't romantic. This is a man in socks looking for the lamp.
 #FAST
 {N} has the fastest kind of Wi-Fi and I'll bet you they use it to look up what DAY it is.
 {N}'s Wi-Fi flies. MINE should fly. I'm the one doing something important over here.
+~{N} has fast Wi-Fi. Fast isn't everything. I was married to fast. Fast was gone before breakfast.
+~{N}'s Wi-Fi is so quick. Too quick. Slow DOWN, sweetie, nobody's timing you. I timed Kyle. Once was plenty.
 #BUSY
 {N}'s channel is jammed solid. It's a parking lot in December and every one of them is honking at me.
+{N} is on the busiest channel around. Everybody's on it. It's like the express lane with eleven people and a coupon.
 #HIDDEN_TWIN
 {N} has a second Wi-Fi. A SECRET one. Same box, no name. Who's that one for, hm? I know a second phone when I see one.
 There's a hidden network inside {N}'s router. Did they think I wouldn't find it? I've found receipts in a man's shoe.
+~{N} has a second Wi-Fi. A hidden one. A little something on the side. Richard had one of those too. Hers was called Brandi.
+{N} runs a second network with no name. Nobody hides a network for a GOOD reason. I hid things from Richard. I know what hiding looks like.
+~A secret second Wi-Fi at {N}. Hidden, quiet and only for special visitors. I had one of those. His name was Kyle.
 #GUEST_NET
 {N} keeps a separate Wi-Fi for company. So there's a GOOD one and a "you people" one. Which one do I get? Which one do I get, {F}?
 {N} has guest Wi-Fi. For the guests. Who are NOT me. I've lived here 22 years.
+~{N} keeps a guest Wi-Fi, so visitors never get into the GOOD stuff. Richard had a guest room like that. Tiffany found her way out of it in a week.
 #MANY_NETS
 {N} needs {K} boxes to get Wi-Fi around that house. {K}! Is it a HOUSE or an airport? Who's in the far room, a pilot?
 {K} Wi-Fi boxes at {N}. Mine reaches the whole house with one, because I live like a HUMBLE person. Tell everyone I said humble.
+~{K} Wi-Fi boxes at {N} to cover one house. All that hardware and they still can't find the spot. I've married men like that.
 #GUESTS
 {K} new phones just landed on {N}'s Wi-Fi. That looks like company. There's DIP over there. I can feel it. Nobody's told me about any dip.
 {K} phones at {N} that weren't there before. Looks like a party. I'm not invited. That's fine. I'll just call bylaw at eleven like a NORMAL person.
@@ -351,19 +481,25 @@ Well, WELL. {N} has a {A}. That's the first peep out of it. I want the receipt a
 TVs. {N} has {K}. {M} has {J}. One of them's rotting faster and I've got the chart.
 {K} TVs at {N}, {J} at {M}. I'd put {M} in the lead for BRAIN cells and it's not a compliment.
 {N} has {K} TVs and {M} has {J}. Between them that's {K} too many and {J} too loud.
+~{N} has {K} TVs. {M} has {J}. It's not a competition. But if it was, {M} would tell you it's not the number, it's the MOTION.
+~{K} TVs at {N} and {J} at {M}. Somebody's measuring. Somebody's always measuring. Men and their TVs.
 #VS_GADGET
 {N} has {K} gadgets. {M} has {J}. I made a chart and I'm mailing it to {M}.
 {K} gadgets at {N}, {J} at {M}. {M} must hear the packages going to the other door.
 {K} at {N}. {J} at {M}. {N} has a problem and {M} has a coat hanger.
 {N}, {K} gadgets. {M}, {J}. One of them can't stop buying and the other one can't START.
 Gadgets. {N} wins, {K} to {J}. Nobody was playing. I was playing.
+~{N} has {K} gadgets. {M} has {J}. It's not how many toys you've got, sweetie. It's whether anybody knows how to PLAY with them.
 #VS_MONEY
-Money. {N} gets {K} out of 10. {M} gets {J}. I'd frame that and hang it on the wrong house.
+Money. {N} gets {K} out of 100. {M} gets {J}. I'd frame that and hang it on the wrong house.
 {N} makes {M} look like the box the good stuff came in. {K} to {J} on my money list.
 Put {N} beside {M} and it's {K} to {J} for money. One of them's a mansion and one of them's a warning.
-{N}, {K} out of 10 for money. {M}, {J}. I hope they never meet. I hope they meet at MY house and I get to watch.
+{N}, {K} out of 100 for money. {M}, {J}. I hope they never meet. I hope they meet at MY house and I get to watch.
 Somebody at {M} should look out the window at {N} and have a good long cry. {K} to {J}.
 If {N} and {M} split a bill, {M} would fake a phone call. {K} to {J} on my money list.
+{N} versus {M}, for money. {K} to {J}. One of them has a nice watch. The other one has a nice personality, apparently.
+~{N} gets {K} out of 100, {M} gets {J}. Money isn't everything. I say that a lot. Usually to Doug's lawyer.
+{K} for {N}, {J} for {M}. I'd tell them to their faces, but I'm not allowed within fifty feet of {M}'s hedge anymore.
 #VS_SPEED
 {N}'s Wi-Fi is on a jet. {M}'s Wi-Fi is waiting for the bus and the bus was cancelled.
 {N} has good Wi-Fi. {M} has a rumour of Wi-Fi.
@@ -371,14 +507,20 @@ If {N} and {M} split a bill, {M} would fake a phone call. {K} to {J} on my money
 {M} could walk over to {N}, watch the whole movie there and be home before it loads at their place.
 I timed it in my head. {N} is quick. {M} is a cautionary tale.
 {M} pays for Wi-Fi the way I paid for marriage. {N} actually got something for it.
+~{N} is quick. {M} is slow. One finishes first and the other one pretends it was nice. That's not a race, that's a MARRIAGE.
+{N} streams in a heartbeat. {M} streams in an ice age.
+~{N}'s Wi-Fi gets there first. {M}'s gets there eventually, and nobody's happy about it. I've been married to both kinds.
+Speed. {N} wins. {M} is still loading the word SPEED.
 #VS_TIE
 {N} and {M}. Same house twice. I can't pick a worse one and it's RUINING my night.
 {N} or {M}? That's like asking which shoe has the gum on it.
 #ZIG
 There's a pack of smart gadgets whispering over by {N}. {K} of them. If they're talking about me I want it in writing.
+{K} little smart gadgets are chattering away near {N}. Lightbulbs talking to light switches. Even the BULBS have friends.
 #ZIG_HUE
 {N} has the colour changing light bulbs. Sixty dollars a BULB. The whole house glows like a sad arcade.
 Mood lighting at {N}. What's the mood? "Dentist who DJs".
+~Mood lighting at {N}. Colour changing bulbs. Red after ten o'clock. I'm not saying anything. I'm writing it DOWN.
 #ZIG_SENSOR
 {K} little door sensors at {N}. They want to know when somebody opens a door. You know who's done that job for 22 years without a BATTERY?
 #THREAD
@@ -388,38 +530,54 @@ Not one smart gadget talking around here. They get up and turn the lights off by
 #CAMERAS
 {K} cameras at {N}. Filming what? Me? I hope they got my good side. I hope they got me waving. With one finger.
 {N} has {K} cameras. I've been watching that house for free for years. They could have just ASKED me what happened.
+~{K} cameras at {N}. What are they FILMING in there? No. Don't tell me. Tell me. Tell me slowly.
+{K} cameras at {N}. They're watching the street. I'm watching THEM. It's a whole ecosystem.
+~{N} has {K} cameras. They like to watch. Who doesn't? I've got binoculars. We're the same, them and me. Except I'm better at it.
 #VACUUM
 {N} has a {A}. Even the VACUUM is trying to get out of there. I've heard it hit the door.
 A {A} at {N}. It's the hardest worker in that house and it eats dirt.
+~{N} has a {A}. It goes around the whole house sucking up after everybody. It's the hardest working thing in there and nobody's ever taken it to dinner.
 #DYSON
 A Dyson at {N}. Hundreds of dollars to push air around. I do that all day for FREE and nobody's put me in a showroom.
+~A Dyson at {N}. All that suction and they STILL can't keep a man.
+A Dyson at {N}. A vacuum that costs more than my first car. Doug got the slot cars, I got the car. Neither of us got a Dyson.
 #BIKE
 {A} at {N}. Two thousand dollars to go nowhere. I could have told them they weren't going anywhere. I've been SAYING it.
 {N} has a {A}. It's got a shirt on it. I don't have to see it. It's got a SHIRT on it.
+~{N} has a {A}. All that hard riding and sweating and they never go anywhere. Sounds like my second marriage.
 #APPLIANCE
 {N} has a {A} with Wi-Fi. It can send a message to your phone. It's the only thing in that kitchen that wants to TALK to them.
 A {A} on the internet at {N}. And the food is still going to taste like {F} made it.
 #BED
 {N} has a bed with Wi-Fi. It gives them a SCORE in the morning. I could give them a score. They wouldn't like it.
+~{N} has a smart bed. It tracks every move they make all night. Must be a very SHORT report.
+~{N} has a bed on the internet. It gives them a sleep score. I'd like to see the OTHER score. I bet it's a two.
 #TOILET
 {N} has a TOILET on the Wi-Fi. On the internet. What's it posting? No. Don't tell me. Tell me.
 #THERMO
 {N} has a smart thermostat. So they can fight about the heat from two different ROOMS now. Progress.
+~{N} has a smart thermostat. They can turn up the heat from anywhere in the world. Shame they can't do it in person.
 #GARAGE
 {N}'s garage door is on the internet. It opens from anywhere in the world, and it's still full of BOXES they're "going to get to".
 #BBQ
 {N} has a barbecue with Wi-Fi. A computer cooks the meat and {F} takes the credit. In an apron. I wasn't INVITED, but I can picture the apron.
+~{N} has a smart barbecue. {F} loves showing everybody their meat. Nobody asked, {F}. Nobody has EVER asked.
 #PET
 {N} has a pet gadget on the Wi-Fi. The animal has its own internet. I had to ask Doug for a second towel.
+{N} has a gadget for the pet. The pet has a gadget. I have a husband-shaped dent in the couch and a cat that hates me.
+A smart pet feeder at {N}. That animal eats on a schedule. I eat over the sink. Who's winning here?
 #WATCH2
 {N} has a {G} watch on the Wi-Fi. It counts their steps. It must be so BORED.
 #VR
 VR goggles at {N}. They looked at this street, looked at their life and said "is there another ONE?"
+~VR goggles at {N}. Strap them on, wave your arms around, alone in the dark. And they call ME sad.
 #SONOS
 {G} speakers at {N}. Very fancy. All that money for perfect sound and they've got no TASTE to put through it.
 {N} has {G} speakers. If I hear ONE thump after eleven I'm coming over there in my robe. Nobody wants the robe.
+~{G} speakers at {N}. Very loud. I can hear everything through the walls. Every bass note. Get a rug. Get some RESPECT.
 #ROKU
 {N} has a Roku. That's a TV for people who say "it's just as good" and then stare at you till you NOD.
+A Roku at {N}. A little box that does what the TV already does. Like a second husband.
 #NAME_FAM
 {N}. So that's the {L}s. They put their NAME on it. That's not Wi-Fi, that's a confession.
 The {L}s. Right there in the Wi-Fi. I had a whole investigation planned and they just HANDED it to me. No respect for the craft.
@@ -443,6 +601,11 @@ People call me a bitch. They're wrong. I'm THE bitch. {N} is just a warm up.
 {N} is the kind of place where the doorbell sounds sorry.
 I had one nice thing to say about {N} and I've decided to keep it. As leverage.
 I'd say {N} peaked early, but I've seen no sign of a peak.
+~{N} is like a cheap date. All talk, no dessert, and you pay for your own parking.
+~{N} is all foreplay and no finish. The house. I'm talking about the HOUSE.
+~If {N} was a man I'd let him buy me a drink, and I'd be gone before the ice melted.
+~{N} is what happens when the good genes leave early and don't call.
+~{N} has the look of a place that peaked in the back seat of a minivan in 1994 and has been coasting ever since.
 #ENTITLED
 {N}'s Wi-Fi comes through MY wall, into my kitchen, and nobody has offered me a dime. That's trespassing. I want rent. I want back rent.
 I'd like to speak to whoever let {N} move in. Not the realtor. HIGHER. I'll hold.
@@ -451,6 +614,7 @@ I listen to {N} all day long and have I had ONE thank you? One? A card? I would 
 {N} never asked if I minded. Minded what? ALL of it. The house. The Wi-Fi. The breathing. I had this street the way I liked it.
 I want {N}'s parking spot, {N}'s Wi-Fi speed and {N}'s apology. In that order. By Friday.
 Who do I see about {N}? There must be SOMEBODY I see about {N}.
+~{N}'s Wi-Fi comes through my bedroom wall every single night. Every NIGHT. I never said yes to that. Buy me dinner first. Apologize first.
 #SOLVE
 You know what would fix this whole street? Me. In charge. With a whistle. {N} goes first.
 {N} needs a restart, a new name and five minutes alone with me.
@@ -466,8 +630,11 @@ Somebody's TOOTHBRUSH is on Bluetooth. The toothbrush has an app. And I bet you 
 There's one of those tracker tags out here. Somebody keeps losing things. I'd start with the PLOT.
 #BLE_TV
 A {G} TV, yelling its own name down the street on Bluetooth. Nobody ASKED you.
+~A {G} TV on Bluetooth, begging anybody at all to connect. Have some dignity. Make them buy you dinner FIRST.
+~A {G} TV, shouting that it wants to be paired. Desperate. I know the type. I married the type.
 #BLE_CAR
 A car on Bluetooth. It wants to pair with me. BUY me dinner.
+~A car out there on Bluetooth, asking to connect. Sweetie, I've got a REAL car now. Doug got the slot cars. I don't do the little ones anymore.
 #AIRPODS
 AirPods nearby. So they can't hear me. So they won't mind if I start with the shoes.
 #STREETBAD
@@ -477,6 +644,7 @@ This street had standards. I wrote them, I laminated them and somebody used them
 {W} houses out there and I'm the only one doing any work.
 I ranked everyone on this street. There's no first place. I'm withholding it.
 {W} houses and I'd trade the lot for one neighbour with manners and a working doorbell.
+{W} houses and not one decent man in the lot. I've checked. Thoroughly. With a clipboard.
 #CLOSER
 And that's the NICE version.
 I said what I said.
@@ -484,19 +652,25 @@ And I'll say it to their face. Through the blinds.
 Somebody had to say it. Nobody asked, but somebody HAD to.
 That's going in the newsletter.
 Put that on their mailbox.
+~Size isn't everything. I'm told.
+~I'm a lady. Mostly.
+~Write that down. Slowly.
 #ASIDE
 Oh, and ANOTHER thing about {N}.
 Hold my tea. I'm not done with {N}.
 Don't get me STARTED on {N}. Too late.
 You know who's on my last nerve? {N}.
+And while we're on {N}, I've got MORE. I always have more. Ask my lawyers.
 #POKE
 Are you even LISTENING? I'm doing some of my best work here.
 Did you just walk away from me? Three men have done that and I got a HOUSE.
 I know you're there. I can hear you not caring.
+Are you even LISTENING? I'm giving you my best material and you're just lying there. Like Doug.
 #MINE
 {N}. That's you. I'd say something but you control the battery.
 {N}. Your place. It's lovely. I have NOTES, but it's lovely.
 Oh, that's your Wi-Fi. I'm legally required to be nice. I'm not. But I'm DOING it.
+{N}. That's yours. I'm going easy on you. Gentle. Gentle isn't really my thing, but for you I'll pretend.
 #AGAIN
 {N} again. Still there. Like a stain.
 #NEWLOCAL
@@ -506,8 +680,10 @@ Shh. I'm working.
 Hush. I hear a router.
 Let's ruin some lives.
 Who's cheap? Who's rich?
-Counting other people's TVs.
+Counting their TVs.
 Opening the good blinds.
+Sizing up their TVs.
+Ear to the glass.
 #BYLAW
 I called bylaw on {N}. {R}. They said that's not illegal. I said "not YET" and I asked who's in charge of making it.
 {N}'s signal crosses my property line. I have a tape measure, I have photos and I have ALL day.
@@ -517,16 +693,23 @@ I asked bylaw if {N}'s Wi-Fi name counts as an eyesore. He sighed at me. I got h
 {N} shouts its name ten times a second, day and night. That's how Wi-Fi works. I don't CARE how it works. Make it stop.
 I filed a noise complaint about {N}'s router. "Ma'am, routers are silent." Not to ME they're not. I can hear it being smug.
 Quiet hours start at eleven. {N}'s Wi-Fi didn't even slow down. I have it in writing. I'm the one who wrote it, but it's in writing.
+{N}'s router never shuts up. It talks more than my sister, and she does it with a mouth full of crackers.
+I can feel {N}'s Wi-Fi in my teeth. My dentist says that's impossible. My dentist doesn't live HERE.
 #HR
 {N} should be reported to HR. Streets don't have HR? Then who have I been emailing?
 If {N} worked with me, I'd have them in HR by lunch. I got a man fired for humming. It was a good hum. That's not the point.
 {R}. That's a hostile environment, that's what that is. It's hostile to ME. I want {N} moved to another street and I want their parking spot.
+~{R}. At {N}. I'd report them to HR for flaunting it. Nobody should flaunt THAT much in a residential area.
+{N} would be a Monday meeting at my old job. A long one. With a whiteboard.
+I'd write {N} up. In triplicate. Doug said I loved paperwork more than him. Doug was right, and the paperwork stayed.
 #PRICE
 {N} paid full price for that {A}. I can FEEL it. I'd have had the manager in tears and twenty percent off by the time they found their wallet.
 A {A} at {N}. They never asked if I had a coupon. I have a drawer. I have coupons for stores that burned down.
 I'd have price matched that {A} at {N}. I once price matched a funeral. It wasn't even my family.
+~{N} paid full price for a {A}. FULL price! I have never paid full price for anything. Not a TV, not a dress and certainly not a MAN.
 #DIVORCE
 Three divorces. I'm not bad at marriage. I'm GREAT at leaving.
+Three divorces. I don't lose husbands. I RETURN them. Doug's still in the box with his slot cars.
 #NOTGOOD
 One star for {N}. I wanted to give zero but the form wouldn't let me. I've complained about the form.
 {R}, and {N} still manages to be a disappointment. That takes talent.
@@ -554,12 +737,21 @@ You're late. {N} has been getting away with things.
 #MODEL_NEW
 {N} has a {A}. That's from {I}. That's practically still WARM. I looked it up and then I threw my slipper.
 {A}. From {I}. At {N}. I want one. I don't know what I'd do with it. I want one and I want {N} to WATCH me have it.
+~{N} has a {A} from {I}. Brand new. Still has that new gadget smell. Kyle had that smell for about a week.
+{N} got a {A}. That came out in {I}. They didn't need it. They WANTED it. I respect that. I married for the same reason.
+~A {A} from {I} at {N}. New, shiny and they can't keep their hands off it. That's the honeymoon. Give it a year.
+{N} has a {A}. {I}! Some of us are still waiting on a new FRIDGE, {F}.
 #MODEL_MID
 {N} has a {A}. From {I}. {U} years old. Not new enough to brag, not old enough to be charming. It's the {F} of electronics.
 That {A} at {N} came out in {I}. It was a big deal THEN. So was I.
+A {A} at {N}, from {I}. {U} years. Old enough to know better, young enough to keep doing it. I've met men like that.
 #MODEL_OLD
 {N} is still using a {A}. That's from {I}! That's {U} years! I've been through HUSBANDS faster than that!
 A {A} from {I} at {N}. {U} years old. It's not vintage, {F}. It's just OLD. Let it go into the light.
+~{N} still has a {A} from {I}. {U} years old and still going. I've had husbands who couldn't go {U} MINUTES.
+{N} has a {A}. That's from {I}. They're hanging on to it like it owes them money.
+~A {A} from {I} at {N}. {U} years of loyalty to one gadget. I didn't get {U} years out of all three husbands put together.
+{U} years old, that {A} at {N}. They'll be buried with it. I'll go to that funeral. I'll sit at the front.
 #MODEL_NOYEAR
 {N} has a {A}. It said so itself. I put it in the binder under "things that should be MINE".
 #MODEL_LIKELY
@@ -567,17 +759,27 @@ There's a {A} out here and only ONE house has that brand. {N}. I'd put Richard's
 #PRICEY
 {N} has a {A}. That was {V} dollars new. {V} dollars! I got less than that for my whole second marriage!
 The {A} at {N} cost {V} dollars when it came out. I had to put my head between my knees. And then I screamed. Into my OWN knees.
+~{N} has a {A}. {V} dollars! Richard spent less than that on our honeymoon, and believe me, you could TELL.
+~{N} spent {V} dollars on a {A}. Richard spent that on a watch once, to impress a woman at the club. It wasn't me. It was never me.
+A {A} at {N}. {V} dollars! For that money I could have had my teeth done AND gone to a lawyer.
 #ROUTER_BOX
 {N}'s router is a {A}. That kind is from {I}. I know routers now. I used to have hobbies.
 {A}. That's what {N} is running. That kind is from {I}. It's not good, it's not bad, it's just THERE. Like a second cousin.
 I know exactly which router they have at {N}. {A}, from {I}. You know what they know about ME? Nothing. They've never asked.
 {N} has a {A} for a router. From {I}. I've got a file on it. The file has a better personality than they do.
+{N} has a {A}. From {I}. It does the job. So did my second husband. I still left.
+~A {A} from {I} at {N}. It works fine, nothing fancy, never surprises anybody. I've been to bed with less.
 #ROUTER_OLD
 {N}'s router is a {A}. That's from {I}. It's been dying longer than some people live.
+~{N}'s router is a {A} from {I}. Old, warm and it needs a minute to get going. That's Doug in a box.
+A {A} at {N}, from {I}. That router has been through more than I have, and I've been through THREE divorces.
 #ROUTER_NEW
 {N} has a {A}. That's about the newest there is. Oh, I'm not upset. This is just what my FACE does.
+{N} has a {A}. Brand new. They waited in line for a router. I don't wait in line for DOCTORS.
 #ROUTER_SURE
 {N}'s router just TELLS you what it is. {A}. No shame at all. It'd be great at a deposition.
+{N}'s router gives its own name out loud. {A}. Bless it. It's the only thing over there that's honest.
+~{A}. That's {N}'s router, and it SAYS so. Big, proud and it wants you to know the model. I've met men like that at weddings.
 #BUDS_NEW
 Somebody near here has {A}. From {I}. {V} dollars to not hear me. Joke's on them. I'll come around the front.
 #BUDS_OLD
@@ -597,8 +799,12 @@ There's an old phone at {N}. Or a cheap one. It's held together with a case and 
 #UPTIME_LONG
 {N} hasn't restarted that router in {I}. {I}! I've had JOBS shorter than that! Turn it off AND on!
 {I} without a restart at {N}. That router's begging. It's BEGGING, {F}. Pull the plug and let it sleep.
+~{I} without a restart at {N}. That router's stayed up longer than any man I ever married, and that says a lot about the men.
+{N}'s router has been on for {I} straight. Even I take a nap. Even DOUG took a nap, and he did nothing.
+~{I} without a break at {N}. That box has more stamina than all three of my husbands put together.
 #UPTIME_SHORT
 {N}'s router came back on {I} ago. Off and on again. It's the only thing {F} knows how to do, and they'll tell people they FIXED it.
+~{N}'s router came back on {I} ago. Short. Short seems to be a theme over there.
 #OUTAGE
 {K} routers all came back on together, {I} ago. That's a power cut. I lost a HAM. Did anyone ask about my ham?
 #STAS
@@ -606,6 +812,7 @@ There's an old phone at {N}. Or a cheap one. It's held together with a case and 
 #CROWDED
 {K} houses all screaming on channel {J}. {N}, {M}, the whole lot of them. There are OTHER channels! It's like watching people try to leave through one door!
 {N} and {M} are both on channel {J}, with {K} houses piled in there. Nobody thinks. NOBODY on this street thinks. I think for all of them and I'm tired.
+~{K} houses on channel {J}. {N}, {M}, the lot of them, all piled into one bed. That's not cozy, sweetie. That's a SCANDAL.
 #BADCHANNEL
 {N} is on channel {J}. NOBODY'S supposed to be on {J}. It wrecks it for everyone on both sides. That's parking across two spots, {F}. I knew you were a two spots person.
 #MYCHANNEL
@@ -614,8 +821,12 @@ YOUR Wi-Fi's on channel {J} with {K} other houses. Move it to {I}. That's free a
 I checked your Wi-Fi. Channel {J}. It's a good one. That's the only nice thing I'm saying TODAY and you got it.
 #COUNTRY
 {N}'s router is set up for {I}. This isn't {I}! They bought it cheap online, I'd bet Doug's boat on it, and Doug's boat is at the bottom.
+{N}'s router thinks it's in {I}. It's not. It's here, with me, and I didn't invite it either.
 #TOPSPEED
 {N}'s router can do {K} megabits a second. They could download the moon. They're watching a man unbox a SHOE, I guarantee it.
+~{N}'s router can do {K} megabits a second. It's all about speed with these people. Speed is overrated. Ask anybody who married Kyle.
+{N}'s router tops out at {K} megabits a second. Their conversation tops out at about four words.
+{K} megabits a second at {N}. I don't need that much speed. I need ONE person on this street to wave back.
 #WEAKLOCK
 {N} still has the old, weak kind of Wi-Fi lock. That's a bank vault made of bread. Update it, {F}. I shouldn't have to raise you.
 #CHANGED
@@ -624,11 +835,15 @@ I had {N} down as {I}. Wrong. It's {A}. I'm never wrong, so I'm blaming {N} for 
 {K} houses out here all have the same {B} box. Baa. Baa. I've lived among sheep for 22 years.
 #SOLAR
 {N} has solar panels. They're getting free power off the sun. That sun shines on MY side first! I want a cut!
+~{N} has solar panels. All that action on the roof and none in the bedroom, I'd bet. I'd bet the Buick.
 #CHARGER
 {N} has a car charger. The car gets fed before the GUESTS do. Not that I'd know. Not that I've been asked.
+~{N} has a car charger. They plug that car in every night and it gets more attention than I got in eleven years with Doug.
 #POOL
 {N} has a hot tub. I've had my swimsuit on under my clothes since MARCH and nobody's said a word.
 Hot tub at {N}. That's people SOUP, {F}. You're sitting in people soup.
+~{N} has a hot tub. Bubbles, jets and people who don't know each other's last names. I've heard stories. I've TOLD stories.
+~Hot tub at {N}. I'm not getting in that, {F}. I know what goes on in hot tubs. I watched Richard's for four years. From the guest room.
 #MAKER3D
 {N} has a 3D printer. They've printed a little dragon. They've all printed the little dragon. Don't let them SHOW you.
 #NAS
@@ -637,6 +852,7 @@ Hot tub at {N}. That's people SOUP, {F}. You're sitting in people soup.
 {N} has a Raspberry Pi. That's a computer for people who tuck in their T-shirt and correct you about STAR trek.
 #CONTROL
 {N} has one of those rich people house systems. They paid a man thousands of dollars because the light switch was too far.
+~{N} has a whole rich person house system. One button and the lights go down and the music comes on, and STILL nothing happens. I can tell. I can always tell.
 #ALARM
 {N} has an alarm system. From what I've heard in there, the burglar would leave them a tip.
 #SPRINKLER
@@ -645,10 +861,12 @@ Hot tub at {N}. That's people SOUP, {F}. You're sitting in people soup.
 The heating at {N} is on the internet. The furnace has a password. MINE has a stick I hit it with, and it respects me.
 #FANCYKITCHEN
 {N} has one of those designer fridges. Fifteen thousand dollars to keep a LIME cold. I have never been so angry at a lime.
+~{N} has one of those designer fridges. Big, cold and expensive. I was married to one of those. His name was Richard.
 #DESKPHONE
 {N} has a real office phone. A desk phone! I'd give anything to SLAM one of those again. You can't slam a cell phone. I've bought nine.
 #ROWER
 {N} has a {A}. Rowing. On DRY land. All that sweating and they're still my neighbour.
+~{N} has a {A}. Stroke, stroke, stroke, and they never get anywhere. I had a husband like that. Two, actually.
 #D_TV_ROUTER
 {N} has {K} TVs hanging off a router from {I}. That's a horse pulling a train. That's why it freezes, {F}! It's not the weather!
 #D_CROWD
@@ -659,10 +877,13 @@ The heating at {N} is on the internet. The furnace has a password. MINE has a st
 {N} bought the newest router there is and put almost NOTHING on it. That's a limousine to the mailbox.
 #D_LOYAL
 {K} {B} things at {N}. One brand. That's not shopping, that's a CULT, and I'd know, I got asked to leave one for being too bossy.
+{K} {B} things at {N}. They don't shop around. Must be nice. I shopped around three times and came home with Kyle.
+~{N} has {K} {B} gadgets. One brand, all the way. That kind of loyalty, in a man, would have been nice ONCE.
 #D_MIXED
 {N} has Apple everything and then a {B} TV. The money ran out! You can HEAR where the money ran out!
 #D_NEVER
 {N} has the factory name, the rental box and {I} without a restart. They plugged it in and walked away. That's not a customer. That's a CRIME scene.
+{N} has never changed a single thing. The name, the box, the settings. Set it and forget it. That's how Richard treated our anniversary.
 #D_NERD
 {N} named it themselves, bought the good router AND locked it up properly. I've got nothing. I've been sitting here for an hour. I HATE them.
 #D_UPGRADE
@@ -673,6 +894,8 @@ Alexa AND Google at {N}. Two robots, both listening, every minute of the day. I 
 {K} cameras at {N} and a fake name on the Wi-Fi. That's somebody who's afraid of something. I hope it's me. I've put in the hours.
 #D_GREEN
 Solar AND an electric car at {N}. No gas bill, no hydro bill. I pay both. I'm paying for the whole STREET to feel good about itself. Where's my plaque?
+Solar panels and an electric car at {N}. They'll tell you about it. You won't even have to ask. You'll try NOT to ask.
+~{N} runs on sunshine and smugness. Solar on the roof, a plug-in car in the driveway. Green, and so is my face.
 #D_FIT
 {A} AND {K} TVs at {N}. We both know which one's winning. One of them has CRUMBS on it.
 #ST_RENAMED
@@ -742,24 +965,40 @@ Doug. Husband number one. ELEVEN years. The man washed paper plates. He split ou
 My first husband Doug proposed with a ring from a pawn shop. It turned my finger green. He said it was an emerald effect.
 Doug took a coupon on our honeymoon. It was for the HOTEL. It was expired. He fought the desk clerk and he lost. That's when I knew.
 Doug bought a boat for four hundred dollars. It sank at the dock. TIED to the dock. I got the house. He got the rope.
+~Doug got the slot cars in the divorce. I got the real car. He still sends me his lap times. I send him my mileage.
+~In the divorce Doug fought for those slot cars like they were the children. I took the real car, the house and the good knives. He took a little track that goes around in a circle. Fitting.
+~Doug could do a hundred laps on that slot car track. Anywhere else, he did ONE. Then he needed a pit stop.
+~Doug wanted his slot cars more than he ever wanted me. I'd stand in the doorway in my good robe and he'd say "not now, Karen, it's a photo finish".
+~Doug said I could keep the car if he got the slot cars. Best trade of my life. His little cars go around and around. So does Doug. Nowhere.
+~Doug held that slot car controller tighter than he ever held me. Gentle on the trigger, Doug said. Doug was gentle on EVERYTHING. That was the problem.
 #EX_RICHARD
 Richard. Husband number two. Rich as sin, four years, and a prenup as thick as a phone book. I signed it at the salon. Under a dryer. I got a FRUIT bowl.
 Richard had two boats, a wine room and a man who ironed his jeans. You know what he never had? The guts to tell me himself. His ASSISTANT divorced me. By email. I was CC'd.
 My second husband Richard once tipped a valet more than he spent on my birthday. I know, because I asked the valet. I asked him for half.
 Richard remarried in six weeks. Six. To a Tiffany. She has my car, my spa membership and my side of the bed, and I hope the heated seats are stuck on high.
+~Richard had a yacht, a jet and an assistant named Brandi. He spent the most on Brandi and got the most use out of the yacht. I got a fruit bowl.
+~Richard's money was enormous. Everything ELSE about Richard was what you'd call efficient.
+~Richard always said "it's not about the size of the boat". He said it on his big boat. Then he'd look at me like I'd brought a raft.
 #EX_KYLE
 Kyle. Husband number three. Nine months. He was younger, he was handsome and he was "between opportunities". He was between my COUCH cushions is where he was.
 Kyle called me "bro" at the altar. In front of the minister. In front of my MOTHER. And I still said "I do", because the deposit was non-refundable.
 My third husband Kyle was going to be famous for playing video games. He had four fans. One was his mom. One was ME. I had to make an account.
 Kyle left me for a girl with a food truck. He took the TV, the good blanket and the Wi-Fi router. The ROUTER. Who takes the router? I had to talk to people.
+~Kyle was twenty years younger. All that energy and none of it went anywhere useful. Like a treadmill. A treadmill that ate my yogurt.
+~Kyle lasted nine months. That's longer than he ever lasted at anything else, and I mean ANYTHING.
+~Kyle told me he was good with his hands. He meant the controller. He only ever meant the controller.
 #EX_ALL
 Three husbands. Doug wouldn't spend a dime, Richard wouldn't share a dime and Kyle never HAD a dime. And I'm the one who's hard to live with?
 Doug, Richard and Kyle walk into a bar. Doug asks for tap water. Richard buys the bar. Kyle falls asleep in it. I've been married to that JOKE.
 People say I'm the common denominator. Three divorces, one Karen. You know what I say? Three MISTAKES, one survivor. Get me a coffee.
 I kept something from every husband. Doug's house, Richard's fruit bowl and Kyle's gaming chair. It's a very good chair. I judge people from it.
+Doug was cheap, Richard was rich and Kyle was quick. Only one of those is a compliment and it's not the one you think.
+One husband saved everything, one spent everything and one was done before the toast. Which one do I miss? None. Trick question.
+Doug got the slot cars, Richard got Tiffany and Kyle got a taco truck. I got the house, the car and the last word. I ALWAYS get the last word.
 #XD_OLD
 {N} is still running that ancient router. You know who else wouldn't replace anything? Doug. Husband number one. We had a toaster you had to HOLD down. For eleven years. I have a strong thumb and a cold heart.
 That fossil of a router at {N} is pure Doug. My first husband. "It still works, Karen." So did I, Doug, and look how THAT ended.
+~That ancient router at {N} is pure Doug. Slow to start, quick to quit, and nobody's switched it off and on properly in YEARS.
 #XD_DEFAULT
 {N} never changed the name on the box. That's my first husband Doug all over. He named our dog "Dog". He said a real name would only confuse the vet.
 {N} left the factory name on. Doug left the price tag on my birthday present. It said "final sale". So was the marriage.
@@ -782,8 +1021,9 @@ All that money at {N}, and I bet they still count the towels when I leave. Richa
 #XR_CAR
 {A} at {N}. Richard had three cars. My second husband. I wasn't allowed to touch the radio in ANY of them. Tiffany drives one now. I hope a bird knows where she parks.
 Of course {N} has a {A}. It's exactly what Richard would buy to impress a woman who isn't me.
+~{A} at {N}. Richard had three. Doug had slot cars. I got the real car from Doug in the divorce, it's a Buick, and I'd race it against that {A} TONIGHT.
 #XR_POOL
-Hot tub at {N}. Richard had one that sat twelve. My second husband. It never had twelve people in it. It had TWO. I wasn't one of them. That's how I got a lawyer.
+~Hot tub at {N}. Richard had one that sat twelve. My second husband. It never had twelve people in it. It had TWO. I wasn't one of them. That's how I got a lawyer.
 #XR_ROUTER
 {N} has the newest router there is. So did Richard. My second husband. He upgraded everything the second something shinier came along. The router. The car. ME.
 #XR_SPEAKER
@@ -797,10 +1037,12 @@ Hot tub at {N}. Richard had one that sat twelve. My second husband. It never had
 #XK_CONSOLE
 {A} at {N}. I was married to one of those. Kyle. Husband number three. I'd say "dinner's ready" and he'd say "I can't pause, it's ONLINE". So was my divorce, Kyle. Took four minutes.
 {N} has a {A}. My third husband Kyle wore the headset to bed. He told a twelve year old named Dragon about our marriage problems. Dragon was on MY side.
+~A {A} at {N}. Kyle had one. He'd play all night and then say he was too tired for anything else. A twelve year old in a headset got more of Kyle than I did.
 #XK_VR
 VR goggles at {N}. Kyle had those. Husband number three. He punched my china cabinet fighting a robot. Then he asked me to get out of the way of his game.
 #XK_TV
 {K} TVs at {N}. Kyle had three on ONE wall. Husband number three. One for the game, one for the other game and one for watching a stranger play a game. I ate in my car.
+~{K} TVs at {N}. Kyle had a bigger one than all of them. The TV. It's always the TV with these men, because nothing ELSE measured up.
 #XK_LIGHT
 Colour changing lights at {N}. My third husband Kyle glued those to MY ceiling. The bedroom was purple. I looked like a grape. A married, furious grape.
 #XK_FAST
@@ -810,6 +1052,7 @@ Look at that speed at {N}. Kyle MADE me get the fast plan. Husband number three.
 #X_COUPLE
 {N}. A lovey dovey Wi-Fi name. Doug wouldn't pay for a name. Richard's name had a trademark. Kyle named ours after himself. Enjoy it while it lasts, lovebirds. I give it a year and I've been RIGHT three times.
 Oh, {N} is in love. How precious. I've done that three times, sweetie. I have the paperwork, the fruit bowl and a guy named Stu at the courthouse who saves me a chair.
+{N}. A couple's Wi-Fi name. They'll be fighting over the password by summer. I know the signs. I invented some of the signs.
 #RANT
 {N} has {R}. {R}! And do I get so much as a wave? I have lived on this street for 22 years. I brought a CASSEROLE to people who moved out before it cooled. I want what's coming to me and I want it GIFT wrapped.
 Let's go through it. {N}. {R}. Who NEEDS that? Who sat down and said "you know what this house is missing"? I'll tell you what it's missing. Shame. It's missing shame and a proper welcome mat.
@@ -818,29 +1061,87 @@ I'm FINE about {N}. I'm fine! They've got {R} and I've got a fruit bowl, and I'm
 {N}. {R}. You know what that tells me? They've got money for THAT, but not one of them has ever asked how I'm doing. I'm doing terrible. Thanks for asking.
 Do NOT talk to me about {N}. {R}. And they walk around like it's nothing! Like it's a normal Tuesday! I've been waiting on a new kettle since the second divorce and THEY get that?
 {N}. {R}. Fine. FINE. You know what I've got? Standards. You know what standards cost? Everything. You know who's paying? ME. Every single day, through this window.
+~{N}. {R}. And I've got a fruit bowl, a Buick and a grudge. You know which one keeps me warm at night? The grudge. The Buick's heater broke in 2019.
 #WEALTH_HI
-{K} out of 10 for {N}. That's the money score. I'd have given them more but I was grinding my teeth.
-Money? {N} gets {K} out of 10. I checked the math three times and called it a dirty word.
-{N} scores {K} out of 10 for money and about a one for deserving it.
+{K} out of 100 for {N}. That's the money score. I'd have given them more but I was grinding my teeth.
+Money? {N} gets {K} out of 100. I checked the math three times and called it a dirty word.
+{N} scores {K} out of 100 for money and about a one for deserving it.
 #WEALTH_LO
-{K} out of 10 for {N}. That's the money score. They lost points for everything I could hear.
-Money? {N} gets {K} out of 10. And I was rounding up. To be kind. It won't happen again.
-{N}. {K} out of 10 for money. I've seen better numbers on a parking ticket.
+{K} out of 100 for {N}. That's the money score. They lost points for everything I could hear.
+Money? {N} gets {K} out of 100. And I was rounding up. To be kind. It won't happen again.
+{N}. {K} out of 100 for money. I've seen better numbers on a parking ticket.
+~{K} out of 100 for {N}. Small. Smaller than they think. Isn't that always the way?
 #WEALTH_MID
-{K} out of 10 for {N}, for money. Right in the middle. Not rich enough to hate, not poor enough to enjoy.
-{N} gets {K} out of 10 on my money list. It's a real list. It's on the fridge.
+{K} out of 100 for {N}, for money. Right in the middle. Not rich enough to hate, not poor enough to enjoy.
+{N} gets {K} out of 100 on my money list. It's a real list. It's on the fridge.
 #STOLEN
 {I} just changed hands! {N} took it off {M}! I love this! I love it when they LOSE things!
 Stop everything. {N} beat {M} for {I}. I'm peeling the sticker off {M}'s trophy right now. It's coming off in little pieces. It's the best part of my day.
 New winner for {I}. {N}. {M} had it and couldn't hold on to it. I was married to three people like that.
 #NICK
 I don't know who lives there, so I call them {F}.
-No name on that one. I've gone with {F}.
+No name for whoever lives there. I've gone with {F}.
 I've decided that's a {F}.
 Let's call them {F}. They look like a {F} from here.
 #HELLO
 Oh, good. You're here. I'm Karen. I've been on this street for 22 years and I have some THINGS to say about it.
 Finally. I'm Karen. Sit. Don't touch the blinds. I've been listening and you are not going to BELIEVE these people.
+Oh, it's you. I'm Karen. Twenty two years on this street, three husbands, and I'm STILL the most interesting thing in it. Sit down.
 #SLEEPY
 I'm going to rest my eyes. I'm not asleep. I can still HEAR them.
 I'm closing the blinds. Not the ears. The ears stay OPEN.
+I'm resting my eyes. Don't get excited. I said RESTING.
+#WISP_ANY
+{N} is with {S}. I looked them up. I look everybody up. It's not a hobby, it's a calling.
+{S} at {N}. They pay {S} every month and {S} has never once called them back. I've been in that relationship. Three times.
+~{N} went with {S}. They wanted something reliable that shows up when it says it will. Join the CLUB, sweetie.
+They're with {S} over at {N}. I could have told them not to. Nobody asks me. Everybody should ask me.
+{S}. That's who {N} gives their money to every month. I give MY money to a lawyer. At least he calls back.
+~{N} is with {S}. Same one, year after year. I admire it. Commitment. I tried it three times. I kept the car.
+{N} and {S}. That's a long relationship. Longer than any of mine, and they fight about the bill a LOT less.
+#WISP_OLD
+{N} is with {S}. The old phone company. That's the internet your grandmother would pick, and she'd still be on hold.
+{S} at {N}. They've been with the same phone company since phones had cords. Loyal. Or lazy. I've married both.
+~{N} is still with {S}. Same company, same plan, same position, for twenty years. I know that kind of marriage. Nobody's happy and nobody moves.
+{N} is on {S}. My mother was on {S}. Her mother was probably on {S}. Some families pass down jewelry.
+{S} at {N}. They've got the internet from the people who used to send a man to fix your phone. He was handsome. That's all I'll say.
+#WISP_LAND
+{N} is with {S}. That's the big old phone company in {T}. Some things in {T} never change, and that's one of them.
+{S}. The phone company. Everybody in {T} complains about them, and everybody in {T} still pays them. That's not a company, that's a FAMILY.
+{S} at {N}. The old phone company in {T}. They've been doing it so long they've forgotten how to do it well.
+#WISP_CABLE
+{N} gets the internet from {S}, the cable people. It came with a box, a remote and a contract longer than my first marriage.
+{S} at {N}. Cable internet. It's fast until 7 o'clock, and then it's slow for everybody, and they all call ME about it. They don't. But they should.
+~{S} at {N}. Cable. It looks great on paper and then it goes soft every evening around 7. Richard was cable.
+{S} at {N}. They bundled the internet with the TV, like a mattress with a pillow they never asked for.
+~{N} gets their internet down the same cable as their TV. One cord doing everything. I was married to a man like that. He was exhausted.
+#WISP_CHEAP
+{N} is on {S}. The cheap one. I respect a budget. I don't respect THEM, but I respect a budget.
+{S} at {N}. They shopped around for the lowest price on the internet and they got it. Congratulations. You get what you pay for, {F}.
+~{N} went with {S}, the bargain one. Cheap, and it does the job, mostly. That was Doug's whole personality.
+{N} is with {S}. They saved a few dollars a month. I hope it was worth it, {F}. You can't buy class. You can't even rent it.
+~{S} at {N}. The cheap one. Cheap is fine. Cheap is fun, for a while. Then it stops working right when you need it. Ask me about Doug.
+#WISP_MOBILE
+{N} gets the internet from {S}. A phone company. They put a PHONE company in charge of the home internet. Bold.
+{S} at {N}. The same people who do their phones. One bill for everything, so when it goes wrong, it all goes wrong at once. Like Kyle.
+{N} gets the internet from {S}. The phone company. So now the Wi-Fi AND the phone can let them down. Efficient.
+~{S} at {N}. Phone and internet, all in one. They like a package deal. I've heard that about them.
+#WISP_FIBRE
+{N} has {S}. Fibre. They make sure the whole street knows they're on fibre. Nobody asked about your fibre, {F}.
+{S} at {N}. Fibre, right to the door. Fast, smooth, and they won't shut up about it. I've dated fast and smooth. It never lasts.
+~{N} is on {S}. Fibre optic. Long, thin and quick. That's what they TELL you, anyway.
+{S} at {N}. Fibre. They talk about fibre the way Richard used to talk about his boat. Nobody asked about the boat either.
+#WISP_SPOT
+{N}. That's {S}'s public Wi-Fi, coming out of somebody's own box. Strangers can use it. Their box lets strangers in and they don't even know. I'd know.
+{N} is the public one from {S}. Anybody walking by can hop on. That box gets around more than Kyle did.
+~{N}. {S} turned somebody's box into a public network. Open to everybody, no questions asked. I knew a woman like that. She's in Florida now.
+{N}. A public network, broadcast from a private home. Anybody can walk by and hop on. I'm not saying I have. I'm saying I COULD.
+#WISP_SAT
+{N} gets the internet from {S}. Satellite. It goes all the way to SPACE and back so they can read about coupons.
+{S} at {N}. Satellite internet. Every time it rains it goes out. I don't blame it. I go out when it rains too. Not far. To the window.
+{N} is on {S}. Satellite internet. Their cat videos go to SPACE. Mine don't even get out of the living room.
+#WISP_SETUP
+{N}. That's the name the box has before you set it up. They never finished setting it up. The {S} man left and they just let it SIT there.
+{N}. That's the set-up name on a {S} box. It's still waiting for them to finish. I know how it feels. I waited on Doug for eleven years.
+~{N}. They started setting up the {S} box and never finished. Started and never finished. That's every man I ever married.
+{N}. That's the name before the set-up. The {S} box has been sitting there, half done, waiting. I know a woman like that. She's me.

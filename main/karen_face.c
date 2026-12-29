@@ -20,7 +20,7 @@ void karen(int X,int Y,const face_t *f)
 {
     for(int y=0;y<FACE_H;y++)for(int x=0;x<FACE_W;x++)if(FACE_MASK[y]>>x&1)dot(X+x,Y+y,FACE_ROWS[y]>>x&1);
     const int e=f->eyes,lx=e==EYE_SIDE?2:f->lookx,ey=Y+23;
-    eye(X+13,ey,e,lx,f->looky,false);eye(X+24,ey,e,lx,f->looky,true);
+    eye(X+13,ey,e==EYE_WINK?EYE_NARROW:e,lx,f->looky,false);eye(X+24,ey,e==EYE_WINK?EYE_SHUT:e,lx,f->looky,true);      // a wink: one eye shut, the other one knowing
     // brows: thin and high, she disapproves for a living
     switch(f->brow){
     case BROW_UP: line(X+15,Y+20,X+18,Y+19,0);line(X+18,Y+19,X+21,Y+20,0);line(X+25,Y+19,X+28,Y+18,0);line(X+28,Y+18,X+32,Y+20,0);break;

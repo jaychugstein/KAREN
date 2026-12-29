@@ -2,10 +2,13 @@
 # lines.txt: her lines, sorted by what makes her say them. sagas.txt: her novel. words.txt: what she looks for in a Wi-Fi name
 # In a line: {N} the house, {M} the other house, {F} her nickname for whoever lives there, {A} a gadget, {B} a make, {K} and {J} numbers,
 # {I} a year or a length of time, {R} what she has heard in there, {V} a price
+# A ~ at the start of a line means it's a cheeky one, and she gives you a wink when she's said it
 order=[];cat={}
 for l in open('tools/lines.txt').read().split('\n'):
     if l.startswith('#'): c=l[1:].lower(); assert c not in cat,c; order.append(c); cat[c]=[]
     elif l.strip(): cat[c].append(l.strip())
+wink={(c,i) for c in order for i,l in enumerate(cat[c]) if l.startswith('~')}
+for c in order: cat[c]=[l[1:].strip() if l.startswith('~') else l for l in cat[c]]
 sag=[];cond=[]
 for l in open('tools/sagas.txt').read().split('\n'):
     if l.startswith('@'): t,a,b=l[1:].split('|'); sag.append((t,a,b,[]))
@@ -18,6 +21,7 @@ o='// made by tools/mklines.py\n#pragma once\n#include <stdint.h>\nenum{%s,CATS}
 st=0;cs=[]
 for c in order: cs.append(st); st+=len(cat[c])
 o+='#define LINES %d\nstatic const uint16_t CAT0[CATS+1]={%s};\nstatic const char *const LINE[LINES]={\n%s\n};\n'%(st,','.join(map(str,cs+[st])),',\n'.join(q(l) for c in order for l in cat[c]))
+o+='static const uint8_t WINK[LINES]={%s};\n'%','.join('1' if (c,i) in wink else '0' for c in order for i in range(len(cat[c])))
 o+='enum{%s};\n#define BEATS 5\ntypedef struct{const char *title;uint8_t a,b;const char *beat[BEATS];}saga_t;\n#define SAGAS %d\nstatic const saga_t SAGA[SAGAS]={\n'%(','.join('R_'+c for c in conds),len(sag))
 for t,a,b,x in sag: assert len(x)==5,t; o+='{%s,R_%s,R_%s,{%s}},\n'%(q(t),a,b,','.join(q(i) for i in x))
 o+='};\n'

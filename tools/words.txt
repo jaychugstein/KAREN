@@ -46,3 +46,9 @@ FANTASY =ninja|=pirate|=viking|=wizard|=dragon|=unicorn|=jedi|=sith|=hobbit|=gan
 INSULT =stupid|=dumb|=idiot|=sucks|=hate|=ugly|=loser|=shut up|=stfu|=wtf|=lol|=lmao|=omg|=bruh|=yolo|=sus|=noob
 COUPLE =sexy|=hot|=babe|=baby|=honey|=sweetie|=darling|=cutie|=hottie|=kiss|=xoxo|=romance|=romantic|=bae|=wifey|=hubby|=husband|=wife|=boyfriend|=girlfriend|=bf|=gf|=married|=wedding|=fiance|=fiancee|=engaged|=couple|=mr|=mrs
 WORK =work|=office|=business|=corp|=inc|=ltd|=llc|=company|=consulting|=solutions|=services|=studio|=llp|=industries|=enterprises|=shop|=store|=salon|=clinic|=dental|=law|=realty|=contracting|=construction|=plumbing|=electric|=roofing|=landscaping
+BUILDING lobby|laundry|laundry room|=gym|concierge|=resident|residents|tenant|tenants|=building|=bldg|amenity|amenities|rooftop|elevator|=parking|superintendent|=super|landlord|management|=mgmt|leasing|=front desk
+WALLS thin wall|thin walls|thinwalls|stomp|stomping|stomper|keep it down|turn it down|turn down|noisy|=quiet|=shh|=shhh|we can hear|i can hear|hear you|hear everything|=walls|=ceiling
+PENTHOUSE penthouse|=ph|top floor|=loft|skyline
+SMOKE smoke|smoking|=420|=weed|=vape|vaping|=bong|=kush|=balcony
+YARD backyard|back yard|=yard|=shed|=garage|=porch|=driveway|=lawn|=garden|=gazebo|=fence|=treehouse
+MINER bitaxe|nerdminer|nerd miner|nerdqaxe|antminer|whatsminer|avalon nano|avalonminer|avalon miner|luckyminer|lucky miner|futurebit|apollo btc|braiins|btc miner|bitcoin miner|=miner|=mining|mining rig|=hashrate|=hash rate

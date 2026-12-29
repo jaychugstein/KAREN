@@ -16,7 +16,7 @@ Karen is a rude little neighbour who lives in your [POOM](https://github.com/The
   <img src="pictures/show.gif" alt="The street slides to a big house with a hot tub, a car and solar panels. Karen says: Hot tub at The Hendersons. Richard had one that sat twelve. My second husband. It never had twelve people in it. It had TWO. I wasn't one of them. That's how I got a lawyer.">
 </p>
 
-**Version 1.0** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.1** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [How much she knows](#how-much-she-knows) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## Read this first
 
@@ -25,7 +25,7 @@ Karen is a rude little neighbour who lives in your [POOM](https://github.com/The
 - **She only listens.** She never joins a network, never tries a password, never reads what anybody is doing online, and never sends anything anywhere.
 - **She can't tell you whether anybody is home,** and she doesn't try.
 - **She doesn't know who lives there.** If there's a name on the Wi-Fi, she reads it. If not, she makes up a nickname and shows it in quotes.
-- **She keeps notes, on your POOM only.** Wi-Fi names, how many of each gadget, and the kind of router and lock. No phones, no times and no places. You can [wipe them](#questions) whenever you like.
+- **She keeps no notes.** She remembers everything while she's open, and forgets every single neighbour the moment you close her or switch the POOM off. Only her settings are saved.
 - **Be decent with her.** Those are real people's homes. Use her at your own place, for a laugh. Don't use her to follow, watch, bother or embarrass anybody, and don't post their network names. Rules about listening to radio signals are different from place to place, so check yours.
 
 Every name in the pictures here is made up.
@@ -34,7 +34,7 @@ Every name in the pictures here is made up.
 
 She's lived on this street for 22 years and she's outlasted three husbands:
 
-- **Doug** was cheap. He proposed with a ring from a pawn shop. It turned her finger green.
+- **Doug** was cheap. He proposed with a ring from a pawn shop. It turned her finger green. He got the slot cars in the divorce. She got the real car.
 - **Richard** was rich. She got a fruit bowl.
 - **Kyle** was younger, and "between opportunities". He never got off the couch.
 
@@ -50,28 +50,43 @@ A few things she's said:
 
 > I asked for the manager of the whole street. They said there isn't one. So I made a badge.
 
-She has over 500 lines, and most of them change with what she's heard.
+She has 823 lines and 23 stories, and most of them change with what she's heard. Lines she said lately sit out, so she doesn't repeat herself.
+
+## How much she knows
+
+Karen has done her homework. Packed into one little POOM app:
+
+- **About 13,000 maker codes.** Every gadget's radio carries a code that says who built it, and she knows about 13,000 of them, covering about 100 brands.
+- **Over 150 gadget models by name,** with the year each came out and what it cost new: phones, TVs, game consoles and handhelds like the Switch 2, Steam Deck and ROG Ally, iPads, earbuds, watches and speakers.
+- **The smart home.** Thermostats, Govee and Hue lights, plugs, cameras, robot vacuums, hot tubs and solar panels, plus bitcoin miners like the Bitaxe and NerdMiner.
+- **44 router models,** from the cheap box the internet company rents out to posh mesh systems, and what each one says about the house it's in.
+- **TV sizes and years** straight from the model number for Samsung, LG, Sony, Hisense, TCL, Vizio, Insignia, Toshiba and Philips. A 75 inch TV does not get past her.
+- **About 70 internet companies** and their factory Wi-Fi names in Canada, the United States, Britain, Ireland, Australia, New Zealand, India, South Africa, Kenya, Singapore, the Philippines and the Caribbean. She knows who rents, who never changed the name and who has the cheap plan.
+- **Bluetooth and Zigbee too,** so smart bulbs, sensors, cars, toothbrushes and headphones all count.
+
+None of it needs the internet. It's all on the POOM.
 
 ## What she works out
 
 Your street is full of gadgets saying hello to each other. Karen puts it together:
 
-- **Who made it.** TVs, consoles, speakers, cameras, printers, robot vacuums, cars, hot tubs, solar panels. If a gadget says its own model out loud, she knows the year and what it cost new, in US dollars.
-- **The router.** The make, about how old it is, how fast it could go, what kind of lock is on it, and how long since anybody restarted it.
-- **Money, out of 10.** You'll see **$?** until she's heard enough to judge.
+- **Who made it.** TVs, consoles, speakers, cameras, printers, robot vacuums, cars, hot tubs, solar panels, bitcoin miners. If a gadget says its own model out loud, she knows the year and what it cost new, in US dollars.
+- **The router.** The make, often the exact model, about how old it is, how fast it could go, what kind of lock is on it, and how long since anybody restarted it.
+- **The internet company.** From the Wi-Fi name and the box, in a dozen countries.
+- **Money, out of 100.** What their gadgets cost new, against everybody else on the street. You'll see **$?** until she's heard enough to judge.
 - **Two and two.** Five TVs on an old router. The best gear on the street and a bargain-bin box. The same game console on two houses' Wi-Fi.
 - **One house or two.** Range extenders, mesh systems and second routers get counted as the one house they are, when she can tell. She's very proud when she catches one.
-- **What's new.** She remembers from last time, so a new TV doesn't get past her.
+- **What's new.** If a new TV switches on while she's listening, it doesn't get past her.
 
 ## Around the app
 
 ### THE STREET
 
 <p align="center">
-  <img src="pictures/street.png" alt="Four houses on the street, each with a name and a money score out of 10">
+  <img src="pictures/street.png" alt="Four houses on the street, each with a name and a money score out of 100">
 </p>
 
-Every house she's heard since you switched her on. A big house means she thinks there's money in it. The hot tubs, cars, solar panels, cameras and glowing TVs are ones she really heard. **Left** and **Right** walk down the street, and **A** opens a file.
+Every house she's heard since you opened her. Houses come in four sizes, from a little bungalow to a big two-storey with a chimney, and a big house means she thinks there's money in it. The hot tubs, cars, solar panels, cameras and glowing TVs are ones she really heard. **Left** and **Right** walk down the street, and **A** opens a file.
 
 ### Their file
 
@@ -91,7 +106,7 @@ Charts for the whole street, two houses side by side, and nine trophies. The tro
 
 ### HER NOVEL
 
-She's writing a novel about the neighbours. It's 21 stories of pure fiction. She says so herself.
+She's writing a novel about the neighbours. It's 23 stories of pure fiction. She says so herself.
 
 ### Buttons
 
@@ -115,7 +130,7 @@ She lives at home. Put her by a window and she runs like a little show: a look a
 - **She dozes off** after 30 minutes alone, but she keeps listening. Set **SLEEP** to **NEVER** in her menu to keep her talking. Plug her in for a long day.
 - **She'll ask which Wi-Fi is yours,** so she can go easier on you. A bit.
 
-The longer she sits, the more she knows.
+The longer she sits, the more she knows, right up until you close her.
 
 ## Put it on your POOM
 
@@ -138,11 +153,11 @@ To open it again later: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT G
 
 **Does she need Wi-Fi?** No. She never connects to anything. She just listens.
 
-**How do I tell her which house is mine?** She'll ask. Or open **THE STREET**, press **A** on your house, press **Left** once to get to the last page, and press **A**.
+**How do I tell her which house is mine?** She'll ask. Or open **THE STREET**, press **A** on your house, press **Left** once to get to the last page, and press **A**. She knows until you close her.
 
-**How do I make her forget everybody?** In her menu, open **HOW SHE KNOWS**, press **Left** once, then **A**.
+**How do I make her forget everybody?** Close her, or switch the POOM off. She keeps no notes, so every time you open her is a fresh start.
 
-**When does she save?** By herself, about every minute and a half if there's something new, and again when you leave with **B** on the title screen.
+**What does she save?** Only her settings: **SOUND**, **LIGHTS**, **SLEEP**, and whether you've told her twice that none of the Wi-Fi is yours. Nothing about your street is ever saved.
 
 **She got something wrong.** She does that. She'll change her mind as she hears more, and she'll blame them for it.
 
@@ -165,10 +180,10 @@ The app is `build/Karen.bin`. It runs from the POOM's game slot.
 | File | What's in it |
 | --- | --- |
 | `main/radio.c`, `main/parse.h` | Her ears: Wi-Fi, Bluetooth and Zigbee take turns, and all three only listen |
-| `main/brain.c` | What she knows: which box is which house, who owns what, the money score, and her notes |
+| `main/brain.c` | What she knows: which box is which house, who owns what, and the money score |
 | `main/talk.c` | What she says next, and why |
 | `main/lines.h` | Every line, made by `tools/mklines.py` from `tools/lines.txt`, `tools/sagas.txt` and `tools/words.txt`. Edit those to give her new material |
-| `main/gear.h`, `main/makers.h` | Models, years and prices, and who makes what |
+| `main/gear.h`, `main/makers.h`, `main/isps.h` | Models, years, prices and TV sizes, who makes what, and the internet companies |
 | `main/ui.c` | Every screen |
 | `main/karen_face.c`, `main/art_face.h` | Her face |
 | `main/hw.c`, `main/synth.h` | The POOM's screen, buttons, lights, motion chip and buzzer |

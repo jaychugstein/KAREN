@@ -21,10 +21,13 @@ M=[
 ('ENPHASE','Enphase','SOLAR',12,0,r'^enphase|^solaredge|^sma solar|^fronius'),('BALBOA','Balboa','POOL',12,0,r'^balboa'),('P3D','3D','MAKER3D',4,0,r'^prusa|^formlabs|^makerbot|^ultimaker'),('NASBOX','Synology','NAS',5,0,r'^synology|^qnap'),('RPI','Raspberry','PI',1,0,r'^raspberry pi'),('CONTROL','Control4','CONTROL',15,0,r'^control4|^crestron|^savant'),('ALARM','alarm','ALARM',4,0,r'^alarm\.com|^vivint|^adt tech|^simplisafe'),('ANKER','Eufy','CAMERA',3,0,r'^fantasia trading'),('SWITCHB','SwitchBot','SMART',2,0,r'^woan'),('RAIN','Rain Bird','SPRINKLER',3,0,r'^rain bird|^orbit irr'),('CARRIER','Carrier','AIRCON',6,0,r'^carrier corp|^mitsubishi electric corp|^lennox|^daikin|^trane'),('SUBZERO','Sub-Zero','FANCYKITCHEN',14,0,r'^sub-zero'),('DESK','office','DESKPHONE',2,0,r'^yealink|^polycom|^avaya|^mitel corp'),('ROW','Concept2','ROWER',6,0,r'^concept2|^tonal$'),('SHIELD','NVIDIA','TV',3,0,r'^nvidia'),('BANG','Bang & Olufsen','SPEAKER',12,0,r'^bang & olufsen'),('SKULL','Skullcandy','SPEAKER',1,0,r'^skullcandy'),('CARS','car','CAR',6,0,r'^ford motor|^bmw ag|^polestar|^lucid motors|^general motors|^rivian'),
 # routers
 ('FORTI','office','ROUTER',4,4,r'^fortinet|^sonicwall|^watchguard|^juniper|^palo alto'),('MIKRO','MikroTik','ROUTER',3,4,r'^routerboard|^mikrotik'),('RUCKUS','Ruckus','ROUTER',6,4,r'^ruckus'),('PEP','Peplink','ROUTER',6,4,r'^peplink'),
-('BELL','Bell','ROUTER',0,1,r'^sagemcom'),('HITRON','Hitron','ROUTER',0,1,r'^hitron'),('ISPBOX','rental','ROUTER',0,1,r'^arris|^commscope|^technicolor|^vantiva|^arcadyan|^sercomm|^askey|^actiontec|^calix|^compal broad|^humax|^cisco spvtg|^zte|^adtran|^smartrg'),
+('BELL','Bell','ROUTER',0,1,r'^sagemcom'),('HITRON','Hitron','ROUTER',0,1,r'^hitron'),('ISPBOX','rental','ROUTER',0,1,r'^arris|^commscope|^technicolor|^vantiva|^arcadyan|^sercomm|^askey|^actiontec|^calix|^compal broad|fiberhome|^kaon|mitrastar|^nokia shanghai|^dasan|^humax|^cisco spvtg|^zte|^adtran|^smartrg'),
 ('TPLINK','TP-Link','ROUTER',1,2,r'^tp-?link'),('DLINK','D-Link','ROUTER',0,2,r'^d-link'),('TENDA','Tenda','ROUTER',0,2,r'tenda|mercusys|totolink'),('BELKIN','Belkin','ROUTER',0,2,r'^belkin'),
 ('NETGEAR','Netgear','ROUTER',2,3,r'^netgear'),('ASUS','Asus','ROUTER',3,3,r'^asustek'),('LINKSYS','Linksys','ROUTER',2,3,r'linksys'),('HUAWEI','Huawei','ROUTER',1,3,r'^huawei tech'),
 ('EERO','eero','ROUTER',4,4,r'^eero'),('UBNT','Ubiquiti','ROUTER',6,4,r'^ubiquiti'),('CISCO','office','ROUTER',4,4,r'^cisco (systems|meraki)|^aruba'),('STARLINK','Starlink','ROUTER',4,1,r'^space exp|^starlink|spacex'),
+('SKYUK','Sky','ROUTER',0,1,r'^sky uk|^bskyb|^british sky'),('TELSTRA','Telstra','ROUTER',0,1,r'^telstra'),('PLUME','Plume','ROUTER',4,4,r'^plume design'),('GOVEE','Govee','LIGHT',1,0,r'intellirocks'),
+# TVs that only ever show up by name, never by maker code
+('PHILTV','Philips','TV',2,0,None),('INSIGNIA','Insignia','TV',1,0,None),('TOSHIBA','Toshiba','TV',1,0,None),
 ]
 rows=[]
 for k,v in d.items():

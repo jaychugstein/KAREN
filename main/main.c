@@ -14,17 +14,17 @@
 #include "nvs_flash.h"
 #include "radio.h"
 #include "ui.h"
-// what she keeps when she's switched off, on this POOM only: the sound setting, which house is yours, and her notes on the houses (past_t in brain.h)
+// what she keeps when she's switched off, on this POOM only: her settings and nothing else. she forgets every neighbour each time
 // (dark: 0xA0, +5 lights off, +10 stays up)
 typedef struct { uint8_t ver, sound, noask, dark; uint32_t mine; } keep_t; static bool s_nvs; typedef struct { uint32_t ver, size, n, sum; past_t p[PASTS]; } notes_t; static notes_t s_n;
 static void load_(void)
 {
-    s_nvs = nvs_flash_init() == ESP_OK; nvs_handle_t h; if (!s_nvs || nvs_open("karen", NVS_READONLY, &h) != ESP_OK) return; keep_t k; size_t n = sizeof k; if (nvs_get_blob(h, "set", &k, &n) == ESP_OK && n == sizeof k && k.ver == 1) { SET.sound = k.sound; if ((k.dark & 0xF0) == 0xA0) { SET.dark = k.dark & 5; SET.up = k.dark & 10; } K.mine = k.mine; K.noask = k.noask == 0xA5; }
-    n = sizeof s_n; if (nvs_get_blob(h, "notes", &s_n, &n) == ESP_OK && n == sizeof s_n && s_n.ver == 1 && s_n.size == sizeof(past_t) && s_n.n <= PASTS && s_n.sum == hash_(s_n.p, sizeof s_n.p)) { K.nwas = s_n.n; for (int i = 0; i < K.nwas; i++) { K.was[i] = s_n.p[i]; K.was[i].name[32] = 0; if (K.was[i].order < 250) K.was[i].order++; } } nvs_close(h);
+    s_nvs = nvs_flash_init() == ESP_OK; nvs_handle_t h; if (!s_nvs || nvs_open("karen", NVS_READONLY, &h) != ESP_OK) return; keep_t k; size_t n = sizeof k; if (nvs_get_blob(h, "set", &k, &n) == ESP_OK && n == sizeof k && k.ver == 1) { SET.sound = k.sound & 1; if ((k.dark & 0xF0) == 0xA0) { SET.dark = k.dark & 5; SET.up = k.dark & 10; } K.noask = k.noask == 0xA5; }
+    nvs_close(h); if (nvs_open("karen", NVS_READWRITE, &h) == ESP_OK) { if (nvs_erase_key(h, "notes") == ESP_OK) nvs_commit(h); nvs_close(h); }      // notes an older Karen wrote down are thrown away
 }
 static bool save_(bool notes)
 {
-    nvs_handle_t h; if (!s_nvs || nvs_open("karen", NVS_READWRITE, &h) != ESP_OK) return false; const keep_t k = { .ver = 1, .sound = SET.sound, .noask = K.noask ? 0xA5 : 0, .dark = 0xA0 | (SET.dark ? 5 : 0) | (SET.up ? 10 : 0), .mine = K.mine }; bool ok = nvs_set_blob(h, "set", &k, sizeof k) == ESP_OK; if (notes) { memset(&s_n, 0, sizeof s_n); s_n.ver = 1; s_n.size = sizeof(past_t); s_n.n = K.nkeep; memcpy(s_n.p, K.keep, sizeof s_n.p); s_n.sum = hash_(s_n.p, sizeof s_n.p); bool w = nvs_set_blob(h, "notes", &s_n, sizeof s_n) == ESP_OK; if (!w) { nvs_erase_key(h, "notes"); w = nvs_set_blob(h, "notes", &s_n, sizeof s_n) == ESP_OK; } ok = w && ok; } nvs_commit(h); nvs_close(h); return ok;
+    nvs_handle_t h; if (!s_nvs || nvs_open("karen", NVS_READWRITE, &h) != ESP_OK) return false; const keep_t k = { .ver = 1, .sound = (uint8_t)(SET.sound ? 1 : 0), .noask = K.noask ? 0xA5 : 0, .dark = 0xA0 | (SET.dark ? 5 : 0) | (SET.up ? 10 : 0), .mine = 0 }; bool ok = nvs_set_blob(h, "set", &k, sizeof k) == ESP_OK; (void)notes; if (false) { memset(&s_n, 0, sizeof s_n); s_n.ver = 1; s_n.size = sizeof(past_t); s_n.n = K.nkeep; memcpy(s_n.p, K.keep, sizeof s_n.p); s_n.sum = hash_(s_n.p, sizeof s_n.p); bool w = nvs_set_blob(h, "notes", &s_n, sizeof s_n) == ESP_OK; if (!w) { nvs_erase_key(h, "notes"); w = nvs_set_blob(h, "notes", &s_n, sizeof s_n) == ESP_OK; } ok = w && ok; } nvs_commit(h); nvs_close(h); return ok;
 }
 static void want_(void)      // linger on the channels of the closest houses, two or three at a time, so everybody gets a turn
 {

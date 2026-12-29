@@ -4,7 +4,8 @@
 #include "../main/lines.h"
 #include "../main/gfx.h"
 #include <stdlib.h>
-static long beeps; void snd(int in, int ms, int f0, int f1, int v, int k) { if (in < 0 || ms <= 0 || f0 <= 0 || v <= 0 || k > 12 || f1 <= 0) { printf("odd beep %d %d %d %d\n", ms, f0, f1, v); exit(1); } beeps++; }
+static long beeps; void snd(int in, int ms, int f0, int f1, int v, int k) { if (f0 < 0 && !ms) return;      // "quiet, please"
+    if (in < 0 || ms <= 0 || f0 <= 0 || v <= 0 || k > 12 || f1 <= 0) { printf("odd beep %d %d %d %d\n", ms, f0, f1, v); exit(1); } beeps++; }
 static uint32_t X = 99; static uint32_t r_(uint32_t n) { X ^= X << 13; X ^= X >> 17; X ^= X << 5; return X % n; }
 static void feed(const ev_t *e) { switch (e->kind) { case EV_AP: { ap_t a = { e->ap.bssid, (const uint8_t *)e->ap.ssid, e->ap.len, e->ap.ch, e->ap.gen, e->ap.width, e->ap.sec, e->ap.util, 0, e->rssi, e->ap.ch > 14, e->ap.six, e->ap.model, { e->ap.cc[0], e->ap.cc[1] }, e->ap.stas, e->ap.ss, e->ap.tkip, e->ap.up }; brain_ap(&a); break; } case EV_STA: brain_sta(e->sta.bssid, e->sta.mac, e->rssi, e->sta.gen); break; case EV_BLE: brain_ble(e->ble.addr, e->ble.rnd, e->ble.name, e->ble.co, e->ble.mfg, e->ble.ml, e->ble.app, e->ble.svc, e->rssi); break; } }
 static int beacon(uint8_t *f, int id, const char *nm) { memset(f, 0, 200); f[0] = 0x80; f[16] = 0x10; f[17] = id >> 8; f[18] = id; f[19] = r_(3); f[20] = id * 7; f[21] = r_(4); memcpy(f + 10, f + 16, 6); f[34] = 0x11; f[28] = r_(256); f[29] = r_(9); int p = 36; const int l = strlen(nm); f[p++] = 0; f[p++] = l; memcpy(f + p, nm, l); p += l; f[p++] = 3; f[p++] = 1; f[p++] = 6; static const uint8_t rsn[] = {48,20,1,0,0,15,172,4,1,0,0,15,172,4,1,0,0,15,172,2,0,0}; memcpy(f + p, rsn, 22); p += 22; f[p++] = 255; f[p++] = 4; f[p++] = 35; p += 3; return p; }
