@@ -16,7 +16,7 @@ Karen is a rude little neighbour who lives in your [POOM](https://github.com/The
   <img src="pictures/show.gif" alt="The street slides to a big house with a hot tub, a car and solar panels. Karen says: Hot tub at The Hendersons. Richard had one that sat twelve. My second husband. It never had twelve people in it. It had TWO. I wasn't one of them. That's how I got a lawyer.">
 </p>
 
-**Version 1.1** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [How much she knows](#how-much-she-knows) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.2** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [The evidence](#the-evidence) · [How much she knows](#how-much-she-knows) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## Read this first
 
@@ -50,7 +50,19 @@ A few things she's said:
 
 > I asked for the manager of the whole street. They said there isn't one. So I made a badge.
 
-She has 823 lines and 23 stories, and most of them change with what she's heard. Lines she said lately sit out, so she doesn't repeat herself.
+She has 877 lines and 23 stories, and most of them change with what she's heard. Lines she said lately sit out, so she doesn't repeat herself, and she never says the same thing about a house twice in a row.
+
+## The evidence
+
+<p align="center">
+  <img src="pictures/evidence.png" alt="Karen's evidence card on a house: its router, a name in disguise, 15 gadgets with 5 TVs, a 65 inch LG OLED and the loudest signal on the street">
+</p>
+
+Before she starts on a house, Karen opens its file. Up to five hard facts come up one at a time, with a tick for each: the router, how long it's been switched on, the lock, the gadgets, the best thing they own, how loud their signal is next to everybody else's, how crowded their channel is, and their money score. Every one of them comes from what she really heard.
+
+Then she roasts them, and every roast hangs on one of those facts. The bar over her speech bubble shows the fact she's working from, like **AWAKE 393 DAYS** or **5 TVs**, so you always know what she's talking about. The insults are hers. The facts aren't.
+
+Press **A** to skip the card, or **Right** to open the whole file.
 
 ## How much she knows
 
@@ -72,6 +84,7 @@ Your street is full of gadgets saying hello to each other. Karen puts it togethe
 
 - **Who made it.** TVs, consoles, speakers, cameras, printers, robot vacuums, cars, hot tubs, solar panels, bitcoin miners. If a gadget says its own model out loud, she knows the year and what it cost new, in US dollars.
 - **The router.** The make, often the exact model, about how old it is, how fast it could go, what kind of lock is on it, and how long since anybody restarted it.
+- **Signal and channels.** Who's the loudest on the street and who's the faintest, who only runs the old 2.4 GHz band, and who parked on the busiest channel with a dozen other houses.
 - **The internet company.** From the Wi-Fi name and the box, in a dozen countries.
 - **Money, out of 100.** What their gadgets cost new, against everybody else on the street. You'll see **$?** until she's heard enough to judge.
 - **Two and two.** Five TVs on an old router. The best gear on the street and a bargain-bin box. The same game console on two houses' Wi-Fi.
@@ -123,7 +136,7 @@ Shake her at your own risk.
 
 ## Leave her on
 
-She lives at home. Put her by a window and she runs like a little show: a look at a house, what's in it, the verdict, and on to the next one. Everybody gets a turn.
+She lives at home. Put her by a window and she runs like a little show: a look at a house, its evidence card, the roasts, the verdict, and on to the next one. Everybody gets a turn. She brings up her husbands now and then, but the neighbours come first.
 
 - **Move her to another room.** She'll notice, listen again, and tell you if it's a better window. Houses she heard from the last room stay on the street.
 - **She catches up.** When she's back in range of somebody, she tells you what changed. Maybe their TV's gone quiet.
@@ -187,7 +200,7 @@ The app is `build/Karen.bin`. It runs from the POOM's game slot.
 | `main/ui.c` | Every screen |
 | `main/karen_face.c`, `main/art_face.h` | Her face |
 | `main/hw.c`, `main/synth.h` | The POOM's screen, buttons, lights, motion chip and buzzer |
-| `test/run.sh` | Runs her on a computer, on a pretend street: every line, extenders, moving rooms, nonsense from the radio, and twelve hours straight |
+| `test/run.sh` | Runs her on a computer, on a pretend street: every line, extenders, moving rooms, nonsense from the radio, twelve hours straight, and 40 random streets with every evidence card drawn and checked |
 
 </details>
 

@@ -44,7 +44,7 @@ NEIGHBOUR =neighbour|=neighbor|neighbours|neighbors|next door|=upstairs|=downsta
 MONEY =cheap|=broke|=poor|=rich|=money|=cash|=bank|=loan|=bills|=debt|=millionaire|=billionaire|=paycheck|=dollar|=bucks|=coins|=crypto|bitcoin|=btc|=doge
 FANTASY =ninja|=pirate|=viking|=wizard|=dragon|=unicorn|=jedi|=sith|=hobbit|=gandalf|=batman|=superman|=marvel|=avenger|=hulk|=thor|=yoda|=vader|=zelda|=mario|=pokemon|=pikachu|=potter|hogwarts|=muggle
 INSULT =stupid|=dumb|=idiot|=sucks|=hate|=ugly|=loser|=shut up|=stfu|=wtf|=lol|=lmao|=omg|=bruh|=yolo|=sus|=noob
-COUPLE =sexy|=hot|=babe|=baby|=honey|=sweetie|=darling|=cutie|=hottie|=kiss|=xoxo|=romance|=romantic|=bae|=wifey|=hubby|=husband|=wife|=boyfriend|=girlfriend|=bf|=gf|=married|=wedding|=fiance|=fiancee|=engaged|=couple|=mr|=mrs
+COUPLE =sexy|=babe|=baby|=honey|=sweetie|=darling|=cutie|=hottie|=kiss|=xoxo|=romance|=romantic|=bae|=wifey|=hubby|=husband|=wife|=boyfriend|=girlfriend|=bf|=gf|=married|=wedding|=fiance|=fiancee|=engaged|=couple|=mr|=mrs
 WORK =work|=office|=business|=corp|=inc|=ltd|=llc|=company|=consulting|=solutions|=services|=studio|=llp|=industries|=enterprises|=shop|=store|=salon|=clinic|=dental|=law|=realty|=contracting|=construction|=plumbing|=electric|=roofing|=landscaping
 BUILDING lobby|laundry|laundry room|=gym|concierge|=resident|residents|tenant|tenants|=building|=bldg|amenity|amenities|rooftop|elevator|=parking|superintendent|=super|landlord|management|=mgmt|leasing|=front desk
 WALLS thin wall|thin walls|thinwalls|stomp|stomping|stomper|keep it down|turn it down|turn down|noisy|=quiet|=shh|=shhh|we can hear|i can hear|hear you|hear everything|=walls|=ceiling

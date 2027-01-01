@@ -22,6 +22,9 @@ st=0;cs=[]
 for c in order: cs.append(st); st+=len(cat[c])
 o+='#define LINES %d\nstatic const uint16_t CAT0[CATS+1]={%s};\nstatic const char *const LINE[LINES]={\n%s\n};\n'%(st,','.join(map(str,cs+[st])),',\n'.join(q(l) for c in order for l in cat[c]))
 o+='static const uint8_t WINK[LINES]={%s};\n'%','.join('1' if (c,i) in wink else '0' for c in order for i in range(len(cat[c])))
+import re
+hu=re.compile(r'\b(doug|richard|kyle|husbands?|married|divorces?|my ex)\b',re.I)
+o+='static const uint8_t HUSB[LINES]={%s};      // the line brings up one of her husbands\n'%','.join('1' if hu.search(l) else '0' for c in order for l in cat[c])
 o+='enum{%s};\n#define BEATS 5\ntypedef struct{const char *title;uint8_t a,b;const char *beat[BEATS];}saga_t;\n#define SAGAS %d\nstatic const saga_t SAGA[SAGAS]={\n'%(','.join('R_'+c for c in conds),len(sag))
 for t,a,b,x in sag: assert len(x)==5,t; o+='{%s,R_%s,R_%s,{%s}},\n'%(q(t),a,b,','.join(q(i) for i in x))
 o+='};\n'

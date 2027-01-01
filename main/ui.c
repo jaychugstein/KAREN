@@ -10,7 +10,7 @@
 #include <stdlib.h>
 #include <string.h>
 set_t SET = { true, false, false }; volatile ears_t EARS; uint8_t LED[9][3]; bool ui_leave, ui_save, ui_wipe; uint8_t ui_dim;
-enum { TITLE, SNOOP, TALK, MENU, STREET, FILE_, VS_, ABOUT, REPORT, TROPHY }; static int s_at, s_from; static uint32_t s_ms, s_in, s_idle, s_blink; static face_t s_f; static uint8_t s_ord[HOUSES]; static int s_on, s_rep; static float s_cam;
+enum { TITLE, SNOOP, TALK, MENU, STREET, FILE_, VS_, ABOUT, REPORT, TROPHY, EVID }; static int s_at, s_from; static uint32_t s_ms, s_in, s_idle, s_blink; static face_t s_f; static uint8_t s_ord[HOUSES]; static int s_on, s_rep; static float s_cam;
 static int s_sel, s_file, s_page, s_va, s_vb, s_about;
 enum { M_CHAT, M_ONE, M_DRAMA, M_AWARD, M_VERSUS }; static int s_mode, s_who, s_award;
 static gossip_t G; static bool s_ask, s_sleepy; static uint32_t s_poked; static int s_seen; static uint32_t s_dark; static int s_darkn; static struct { uint16_t a, n; } s_ln[64]; static uint8_t s_pg[24]; static int s_nln, s_npg, s_p, s_ch, s_tot; static uint32_t s_typed, s_done; static char s_listen[64];
@@ -53,10 +53,13 @@ static void sting_(void)
 static void start_(void) { wrap_(); s_p = 0; open_page_(); sting_(); s_typed = s_ms + 180; }
 static void go_(int to) { s_from = s_at; s_at = to; s_in = s_ms; }
 static bool s_roll_on; static uint32_t s_cutend; static void cut_(void);      // nobody pressed anything, so she runs the show: a look at the house first, then what she thinks of it
+static char s_cl[CARD][9], s_cv[CARD][2][26]; static int s_cn, s_ticks;      // the evidence card she shows before she starts on a house
+#define CARD_AT(r) (350 + (r) * 520)      // when each row of it comes up
+static bool card_(void) { if (G.who < 0 || G.who >= K.nh) return false; s_cn = talk_card(G.who, s_cl, s_cv); if (s_cn < 3) return false; go_(EVID); s_ticks = 0; s_cutend = s_ms + CARD_AT(s_cn - 1) + 3000; return true; }
 static void gossip_(void)
 {
     switch (s_mode) { case M_ONE: talk_next(&G, s_who); break; case M_DRAMA: talk_saga(&G, true); break; case M_AWARD: { const char *t; int w; talk_award(&G, s_award, &t, &w); snprintf(G.tag, sizeof G.tag, "%s", t); break; } case M_VERSUS: talk_vs(&G, s_va, s_vb); break; default: if (talk_busy() || !talk_event(&G)) talk_next(&G, -1); }
-    if (talk_cut() && s_roll_on && s_mode == M_CHAT && G.who >= 0) { cut_(); return; } start_();
+    const bool cut = talk_cut() && s_mode == M_CHAT && G.who >= 0; if (cut && s_roll_on) { cut_(); return; } if (cut && card_()) return; start_();
 }
 static void talk_(int mode, int who) { s_mode = mode; s_who = who; go_(TALK); gossip_(); }
 
@@ -154,6 +157,13 @@ static void draw_street_(void)      // the whole street, side by side, closest h
     line(0, 50, 127, 50, 1); const house_t *h = &K.h[s_ord[s_sel]]; box(0, 53, 128, 11, 1); char b[40]; snprintf(b, sizeof b, "%s", h->hidden ? "(NO NAME)" : h->name); const int rw = h->mine ? 22 : rich_(126, 55, brain_sure(s_ord[s_sel]) ? h->rich : 0, 0), nw = 126 - rw - 6; if (h->mine) T("YOU", 104, 55, 0); if (Tw(b) > nw) slide_(b, 3, 55, nw, 0); else T(b, 3, 55, 0); for (int i = 0; i < 128; i += 8) box((i - cam % 8 + 136) % 136 - 4, 52, 4, 1, 1);
 }
 static void cut_(void) { order_(); s_sel = where_(G.who); const float to = s_sel * SLOT; if (s_cam < to - 2.5f * SLOT || s_cam > to + 2.5f * SLOT) s_cam = to + (s_cam > to ? 2.5f : -2.5f) * SLOT; s_cutend = s_ms + 3400; go_(STREET); }
+static void draw_evid_(void)      // a white frame with a clear gap inside it, the house at the top, and the facts as they come up
+{
+    line(0, 0, 127, 0, 1); line(0, 63, 127, 63, 1); line(0, 0, 0, 63, 1); line(127, 0, 127, 63, 1); box(2, 2, 124, 10, 1);
+    const house_t *h = G.who >= 0 && G.who < K.nh ? &K.h[G.who] : NULL; slide_(!h ? "" : h->hidden ? "(NO NAME)" : h->name, 5, 3, 118, 0);
+    const int t = s_ms - s_in; int n = t < CARD_AT(0) ? 0 : 1 + (t - CARD_AT(0)) / 520; if (n > s_cn) n = s_cn;
+    for (int r = 0; r < n; r++) { const int y = 15 + r * 9, x = 4 + Tw(s_cl[r]) + 5, room = 124 - x; char v[26]; snprintf(v, sizeof v, "%s", s_cv[r][Tw(s_cv[r][0]) <= room ? 0 : 1]); while (v[0] && Tw(v) > room) v[strlen(v) - 1] = 0; T(s_cl[r], 4, y, 1); T(v, 124 - Tw(v), y, 1); }
+}
 static void draw_file_(void)
 {
     const house_t *h = &K.h[s_file]; char b[48]; bar_(h->hidden ? "(NO NAME)" : h->name, 0, 128);
@@ -208,7 +218,7 @@ static void draw_about_(void) { char b[24]; snprintf(b, sizeof b, "HOW SHE KNOWS
 // ---------------------------------------------------------------- the lights follow her mood
 static void lights_(void)
 {
-    static const uint8_t C[][3] = { {150, 20, 90}, {150, 60, 20}, {170, 0, 0}, {170, 120, 0}, {160, 30, 60}, {80, 0, 150}, {0, 40, 150} }; const uint8_t m = s_at == TALK ? G.mood : s_at == SNOOP ? MOOD_SIDE : MOOD_SMUG; const int ph = (int)(s_ms / 9 % 512); int br = ph < 256 ? ph : 511 - ph; br = 70 + br * 90 / 255; if (s_at == TALK && s_ch < s_tot) br = 110 + (int)((s_ms / 60 * 37) % 45); if (s_at == TALK && G.mood == MOOD_GASP && s_ms - s_typed < 400) br = 190;
+    static const uint8_t C[][3] = { {150, 20, 90}, {150, 60, 20}, {170, 0, 0}, {170, 120, 0}, {160, 30, 60}, {80, 0, 150}, {0, 40, 150} }; const uint8_t m = s_at == TALK ? G.mood : s_at == SNOOP || s_at == EVID ? MOOD_SIDE : MOOD_SMUG; const int ph = (int)(s_ms / 9 % 512); int br = ph < 256 ? ph : 511 - ph; br = 70 + br * 90 / 255; if (s_at == TALK && s_ch < s_tot) br = 110 + (int)((s_ms / 60 * 37) % 45); if (s_at == TALK && G.mood == MOOD_GASP && s_ms - s_typed < 400) br = 190;
     br = SET.dark ? 0 : br * 2 / 5;      // a glow, not a lighthouse
     for (int i = 0; i < 9; i++) for (int k = 0; k < 3; k++) { int v = C[m][k] * br / 255; if (s_at == SNOOP) { const int d = abs((int)(s_ms / 110 % 16) - 8 - i + 0); v = d < 3 ? v : v / 4; } const int o = LED[i][k]; LED[i][k] = ui_dim == 2 || SET.dark ? 0 : o + (v - o) / 4 + (v > o); if (LED[i][k] > v && v == 0 && LED[i][k] < 4) LED[i][k] = 0; }
 }
@@ -225,7 +235,7 @@ void ui_frame(uint32_t ms, uint8_t hit, bool shaken)
     else if (idle > 600000 && !ui_dim) ui_dim = 1;
     if (shaken && ui_dim < 2 && s_at == TALK && K.nh) { talk_cat(&G, C_SHAKE, -1, -1, 0); G.mood = MOOD_MAD; s_mode = M_CHAT; start_(); hit = 0; }
     if (s_cutend) {      // in the middle of a cutaway. A gets on with it, anything else and the page is yours
-        if (hit & K_B) { s_cutend = 0; back_(); s_sel = I_GOSSIP; go_(MENU); hit = 0; } else if ((hit & K_A) || ms >= s_cutend) { const bool st = s_at == STREET; s_cutend = 0; go_(TALK); if (st) start_(); else { s_roll_on = true; gossip_(); s_roll_on = false; } hit = 0; } else if (hit) s_cutend = 0; }
+        if (hit & K_B) { s_cutend = 0; back_(); s_sel = I_GOSSIP; go_(MENU); hit = 0; } else if ((hit & K_A) || ms >= s_cutend) { const bool st = s_at == STREET, ev = s_at == EVID; s_cutend = 0; if (!(st && card_())) { go_(TALK); if (st || ev) start_(); else { s_roll_on = true; gossip_(); s_roll_on = false; } } if (st || ev) click_(); hit = 0; } else if (hit) s_cutend = 0; }
     switch (s_at) {
     case TITLE: if ((hit & K_A) || ms - s_in > 40000) { click_(); show_(); } else if (hit & K_B) { back_(); ui_leave = true; } break;
     case SNOOP: { const uint32_t t = ms - s_in; if (hit & K_B) { back_(); go_(TITLE); break; } if ((t > 5000 && EARS.sweeps && EARS.bles && EARS.zigs) || t > 45000 || ((hit & K_A) && t > 1500 && K.nh)) talk_(M_CHAT, -1); break; }
@@ -240,6 +250,8 @@ void ui_frame(uint32_t ms, uint8_t hit, bool shaken)
     case STREET: if (s_on > K.nh) order_(); if (s_on < K.nh && ms - s_in > 4000) { bool in[HOUSES] = { false }; for (int i = 0; i < s_on; i++) in[s_ord[i]] = true; for (int i = 0; i < K.nh; i++) if (!in[i]) s_ord[s_on++] = i; }      // new ones move in at the far end, so nothing jumps
         if (s_on) { if ((hit & K_L) && s_sel > 0) { s_sel--; click_(); } if ((hit & K_R) && s_sel < s_on - 1) { s_sel++; click_(); } if (hit & K_U) { s_sel = 0; click_(); } if (hit & K_D) { s_sel = s_on - 1; click_(); } if (s_sel >= s_on) s_sel = s_on - 1; if (hit & K_A) { click_(); s_file = s_ord[s_sel]; s_page = 0; go_(FILE_); s_from = STREET; break; } } if (hit & K_B) { back_(); s_sel = I_STREET; go_(MENU); } break;
     case REPORT: if (hit & (K_A | K_R | K_D)) { click_(); s_rep = (s_rep + 1) % REPS; s_in = ms; } if (hit & (K_L | K_U)) { click_(); s_rep = (s_rep + REPS - 1) % REPS; s_in = ms; } if (hit & K_B) { back_(); s_sel = I_REPORT; go_(MENU); } break;
+    case EVID: { const int t = ms - s_in; int n = t < CARD_AT(0) ? 0 : 1 + (t - CARD_AT(0)) / 520; if (n > s_cn) n = s_cn; if (n > s_ticks) { s_ticks = n; beep_(0, 16, 1900, 1500, 200, 0); }      // a tick for each fact as it lands
+        if (hit & K_A) { click_(); go_(TALK); start_(); } else if (hit & K_B) { back_(); s_sel = I_GOSSIP; go_(MENU); } else if ((hit & K_R) && G.who >= 0 && G.who < K.nh) { click_(); s_file = G.who; s_page = 0; go_(FILE_); s_from = TALK; } break; }
     case TROPHY: if (hit & (K_R | K_D)) { s_award = (s_award + 1) % AWARDS; fanfare_(); s_in = ms; } if (hit & (K_L | K_U)) { s_award = (s_award + AWARDS - 1) % AWARDS; fanfare_(); s_in = ms; } if (hit & K_A) { click_(); talk_(M_AWARD, -1); } if (hit & K_B) { back_(); s_sel = I_AWARDS; go_(MENU); } break;
     case FILE_: if (s_file >= K.nh || s_file < 0) { order_(); s_sel = 0; go_(STREET); break; } if (hit & K_L) { s_page = (s_page + 4) % 5; click_(); } if (hit & K_R) { s_page = (s_page + 1) % 5; click_(); } if (hit & (K_U | K_D)) { if (!s_on || s_on > K.nh) order_(); if (!s_on) break; int i = where_(s_file); i = (i + (hit & K_D ? 1 : s_on - 1)) % s_on; s_file = s_ord[i]; click_(); }
         if (hit & K_A) { click_(); if (s_page == 4) { if (!K.h[s_file].hidden) { brain_mine(K.h[s_file].mine ? -1 : s_file); ui_save = true; } } else talk_(M_ONE, s_file); } if (hit & K_B) { back_(); order_(); s_sel = where_(s_file); s_cam = s_sel * SLOT; go_(STREET); } break;
@@ -247,5 +259,5 @@ void ui_frame(uint32_t ms, uint8_t hit, bool shaken)
     case ABOUT: if ((hit & K_A) && s_about == 2) { click_(); s_sel = I_HOW; go_(MENU); break; } else if (hit & (K_A | K_R | K_D)) { click_(); s_about = (s_about + 1) % 3; } if (hit & (K_L | K_U)) { click_(); s_about = (s_about + 2) % 3; } if (hit & K_B) { back_(); s_sel = I_HOW; go_(MENU); } break;      // she keeps nothing, so there is nothing to wipe
     }
     if (K.dirty) { K.dirty = false; ui_save = true; }
-    cls(); face_(); switch (s_at) { case TITLE: draw_title_(); break; case SNOOP: draw_snoop_(); break; case TALK: draw_talk_(); break; case MENU: draw_menu_(); break; case STREET: draw_street_(); break; case FILE_: draw_file_(); break; case VS_: draw_vs_(); break; case ABOUT: draw_about_(); break; case REPORT: draw_report_(); break; case TROPHY: draw_trophy_(); break; } lights_();
+    cls(); face_(); switch (s_at) { case TITLE: draw_title_(); break; case SNOOP: draw_snoop_(); break; case TALK: draw_talk_(); break; case MENU: draw_menu_(); break; case STREET: draw_street_(); break; case FILE_: draw_file_(); break; case VS_: draw_vs_(); break; case ABOUT: draw_about_(); break; case REPORT: draw_report_(); break; case TROPHY: draw_trophy_(); break; case EVID: draw_evid_(); break; } lights_();
 }

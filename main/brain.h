@@ -68,6 +68,8 @@ void talk_award(gossip_t *g, int i, const char **title, int *who); // i: 0 to AW
 #define AWARDS 9
 int  talk_winner(int i);               // who holds that trophy this second
 void talk_vs(gossip_t *g, int a, int b);
+#define CARD 5
+int  talk_card(int h, char lab[CARD][9], char val[CARD][2][26]);      // the evidence card on a house. returns how many rows
 bool vs_pick(int *a, int *b);
 const char *shown(int h);
 uint32_t brain_up(int h);              // seconds since its router was last switched on. 0: it won't say
