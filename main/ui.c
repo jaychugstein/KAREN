@@ -215,12 +215,54 @@ static void draw_trophy_(void)
 static const char *const AB[][6] = { { "Karen only LISTENS.", "Routers, gadgets and", "smart homes talk to", "each other all day.", "She never joins in", "and never logs on." }, { "Models and years are", "real, if a gadget says", "them out loud. A \"?\"", "means she worked it", "out. No name on the", "Wi-Fi? She picks one." }, { "She keeps no notes.", "Close her, or switch", "the POOM off, and she", "forgets every single", "neighbour. Only her", "settings are saved." } };
 static void draw_about_(void) { char b[24]; snprintf(b, sizeof b, "HOW SHE KNOWS  %d/3", s_about + 1); bar_(b, 0, 128); for (int i = 0; i < 6; i++) T(AB[s_about][i], 5, 13 + i * 8 + (i > 5), 1); }
 
-// ---------------------------------------------------------------- the lights follow her mood
+// ---------------------------------------------------------------- the lights
+// The POOM's lights are two groups. The 6 under the arrows sit in steps (light 0 on top, 1 and 2 under it, 3, 4 and 5
+// along the bottom): they're her STREET, six windows, one for each house she's heard, lit by how much money she thinks
+// is in there. The 3 up by the buttons (6 and 7 side by side, 8 under 7) are KAREN: her mood colour, and her mouth,
+// flickering with every word she types. A new house pops its window white; each fact on an evidence card clicks one on.
+static const uint8_t WIN_[6] = { 3, 4, 5, 1, 2, 0 };      // which light is which window: the bottom row first, then up the steps
+static const uint8_t MOODC_[][3] = { {210, 20, 120}, {210, 80, 20}, {255, 0, 0}, {255, 190, 0}, {230, 40, 90}, {120, 0, 230}, {0, 60, 230} };
+static void money_c_(int rich, int *c) { const float k = (rich < 1 ? 1 : rich > 100 ? 100 : rich) / 100.f; c[0] = 255; c[1] = (int)(10 + 210 * k); c[2] = (int)(60 * k * k * k); }      // broke is red, middling is orange, loaded is gold
+static float tri_(uint32_t ms, uint32_t per) { const uint32_t p = ms % per; return p < per / 2 ? p * 2.f / per : 2 - p * 2.f / per; }
 static void lights_(void)
 {
-    static const uint8_t C[][3] = { {150, 20, 90}, {150, 60, 20}, {170, 0, 0}, {170, 120, 0}, {160, 30, 60}, {80, 0, 150}, {0, 40, 150} }; const uint8_t m = s_at == TALK ? G.mood : s_at == SNOOP || s_at == EVID ? MOOD_SIDE : MOOD_SMUG; const int ph = (int)(s_ms / 9 % 512); int br = ph < 256 ? ph : 511 - ph; br = 70 + br * 90 / 255; if (s_at == TALK && s_ch < s_tot) br = 110 + (int)((s_ms / 60 * 37) % 45); if (s_at == TALK && G.mood == MOOD_GASP && s_ms - s_typed < 400) br = 190;
-    br = SET.dark ? 0 : br * 2 / 5;      // a glow, not a lighthouse
-    for (int i = 0; i < 9; i++) for (int k = 0; k < 3; k++) { int v = C[m][k] * br / 255; if (s_at == SNOOP) { const int d = abs((int)(s_ms / 110 % 16) - 8 - i + 0); v = d < 3 ? v : v / 4; } const int o = LED[i][k]; LED[i][k] = ui_dim == 2 || SET.dark ? 0 : o + (v - o) / 4 + (v > o); if (LED[i][k] > v && v == 0 && LED[i][k] < 4) LED[i][k] = 0; }
+    float w[9][3] = { {0} }; static uint32_t pop[9], mouth; static int had_nh, had_ch, had_tick; static uint32_t had_sw; const uint32_t a = s_ms - s_in;
+#define PUTL(i, r, g, b, k) do { const float k_ = (k) < 0 ? 0 : (k) > 1 ? 1 : (k); w[i][0] += (r) * k_; w[i][1] += (g) * k_; w[i][2] += (b) * k_; } while (0)
+    const uint8_t m = s_at == TALK ? G.mood : s_at == SNOOP || s_at == EVID || s_at == STREET || s_at == FILE_ || s_at == VS_ ? MOOD_SIDE : MOOD_SMUG; const uint8_t *mc = MOODC_[m];
+    // her, by the buttons: a slow breath in her mood, and a flick of light for each letter as she says it
+    if (s_at == TALK && s_ch > had_ch && s_ch < s_tot && s_ms >= s_typed) mouth = s_ms; had_ch = s_ch;
+    { const float br = .18f + .22f * tri_(s_ms, 2600), mo = s_ms - mouth < 140 ? 1 - (s_ms - mouth) / 140.f : 0; PUTL(6, mc[0], mc[1], mc[2], br + mo * .8f); PUTL(7, mc[0], mc[1], mc[2], br * .8f + mo * .8f); PUTL(8, mc[0], mc[1], mc[2], br * .6f + mo); }
+    // her street, under the arrows
+    if (K.nh > had_nh && had_nh < 6) for (int i = had_nh; i < K.nh && i < 6; i++) pop[WIN_[i]] = s_ms; had_nh = K.nh;      // somebody new: their window blinks on
+    switch (s_at) {
+    case TITLE: for (int i = 0; i < 6; i++) { const uint32_t q = (s_ms + i * 1733u) % 5200u; PUTL(WIN_[i], 255, 120, 30, .1f + (q < 900 ? .8f * (1 - q / 900.f) : 0)); } break;      // curtains twitching, one at a time
+    case SNOOP: {      // a window for each house she's heard, and her ears: blue for Wi-Fi, white for Bluetooth, green for the smart homes
+        const uint32_t sw = EARS.sweeps + EARS.bles + EARS.zigs; if (sw != had_sw) { had_sw = sw; pop[7] = s_ms; } const int c3[3] = { EARS.zig ? 40 : EARS.ble ? 200 : 20, EARS.zig ? 255 : EARS.ble ? 200 : 90, EARS.zig ? 60 : 255 };
+        for (int i = 0; i < 3; i++) { w[6 + i][0] = w[6 + i][1] = w[6 + i][2] = 0; PUTL(6 + i, c3[0], c3[1], c3[2], .12f + .5f * (tri_(s_ms + i * 300, 900) > .8f)); }
+        for (int i = 0; i < 6; i++) { if (i < K.nh) { int c[3]; money_c_(brain_sure(i) ? K.h[i].rich : 30, c); PUTL(WIN_[i], c[0], c[1], c[2], .5f + .25f * tri_(s_ms + i * 500, 3000)); } else PUTL(WIN_[i], 30, 60, 160, (s_ms / 160 % 6) == (uint32_t)i ? .12f : .02f); }      // empty windows: her eyes running along the dark
+        break; }
+    case EVID: {      // the card: each fact that lands lights the next window, in that house's money colour
+        int c[3]; money_c_(G.who >= 0 && G.who < K.nh ? K.h[G.who].rich : 30, c); const int n = a < CARD_AT(0) ? 0 : 1 + (a - CARD_AT(0)) / 520; if (n != had_tick && n > 0 && n <= 6) pop[WIN_[n - 1]] = s_ms; had_tick = n;
+        for (int i = 0; i < 6 && i < n && i < s_cn + 1; i++) PUTL(WIN_[i], c[0], c[1], c[2], .9f); break; }
+    case TALK: {      // the house she's on about glows; the rest of the street reacts to her
+        const int who = G.who >= 0 && G.who < 6 ? G.who : -1, vs = G.vs >= 0 && G.vs < 6 && G.vs != who ? G.vs : -1;
+        for (int i = 0; i < 6 && i < K.nh; i++) { int c[3]; money_c_(brain_sure(i) ? K.h[i].rich : 30, c); PUTL(WIN_[i], c[0], c[1], c[2], i == who || i == vs ? .75f + .25f * tri_(s_ms, 1400) : .12f); }
+        if (m == MOOD_GASP && s_ms - s_typed < 500) for (int i = 0; i < 9; i++) PUTL(i, 255, 240, 210, 1 - (s_ms - s_typed) / 500.f);      // oh!
+        else if (m == MOOD_LAUGH) { const int k = s_ms / 110 % 6; PUTL(WIN_[k], 255, 190, 0, .9f); }      // heh heh, skipping down the street
+        else if (m == MOOD_MAD) for (int i = 0; i < 6; i++) PUTL(i, 255, 0, 0, .12f + .3f * tri_(s_ms, 700));      // the whole street goes red
+        else if (m == MOOD_SAD) for (int i = 0; i < 6; i++) PUTL(i, 0, 60, 230, .14f * (1 - a / 4000.f));
+        else if (m == MOOD_SIDE) { const uint8_t P[4] = { 0, 2, 4, 2 }; PUTL(P[s_ms / 650 % 4], 120, 0, 230, .8f); }      // a peek here, a peek there
+        break; }
+    case STREET: case FILE_: { const int q = s_at == FILE_ ? s_file : s_sel < s_on ? s_ord[s_sel] : -1; for (int i = 0; i < 6 && i < K.nh; i++) { int c[3]; money_c_(brain_sure(i) ? K.h[i].rich : 30, c); PUTL(WIN_[i], c[0], c[1], c[2], i == q ? .9f : .12f); } break; }
+    case VS_: { int c[3]; if (s_va < K.nh) { money_c_(K.h[s_va].rich, c); for (int i = 0; i < 3; i++) PUTL(WIN_[i], c[0], c[1], c[2], .8f); } if (s_vb < K.nh) { money_c_(K.h[s_vb].rich, c); for (int i = 3; i < 6; i++) PUTL(WIN_[i], c[0], c[1], c[2], .8f); } break; }      // one house along the bottom, the other up the steps
+    case TROPHY: for (int i = 0; i < 6; i++) { const uint32_t q = (s_ms + i * 977u) % 1500u; PUTL(i, 255, 190, 30, .12f + (q < 200 ? .7f * (1 - q / 200.f) : 0)); } for (int i = 6; i < 9; i++) PUTL(i, 255, 190, 30, .35f); break;      // gold, glinting
+    case REPORT: { const int k = s_rep; for (int i = 0; i < 6; i++) PUTL(WIN_[i], 180, 120, 255, i <= k ? .2f : .03f); break; }
+    default: for (int i = 0; i < 6; i++) PUTL(WIN_[i], mc[0], mc[1], mc[2], .04f); break;
+    }
+    for (int i = 0; i < 9; i++) if (pop[i] && s_ms - pop[i] < 420) PUTL(i, 255, 255, 255, 1 - (s_ms - pop[i]) / 420.f);
+#undef PUTL
+    const int br = SET.dark ? 0 : 2;      // a glow, not a lighthouse: about two fifths of full
+    for (int i = 0; i < 9; i++) for (int k = 0; k < 3; k++) { int v = (int)w[i][k]; v = v > 255 ? 255 : v; v = v * br / 5; const int o = LED[i][k]; LED[i][k] = ui_dim == 2 || SET.dark ? 0 : o + (v - o) / 3 + (v > o); if (LED[i][k] > v && v == 0 && LED[i][k] < 4) LED[i][k] = 0; }
 }
 
 void ui_begin(void) { brain_moved = moved_; s_at = TITLE; s_in = s_ms; s_idle = s_ms; talk_reset(); }

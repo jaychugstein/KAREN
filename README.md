@@ -16,7 +16,7 @@ Karen is a rude little neighbour who lives in your [POOM](https://github.com/The
   <img src="pictures/show.gif" alt="The street slides to a big house with a hot tub, a car and solar panels. Karen says: Hot tub at The Hendersons. Richard had one that sat twelve. My second husband. It never had twelve people in it. It had TWO. I wasn't one of them. That's how I got a lawyer.">
 </p>
 
-**Version 1.2** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [The evidence](#the-evidence) · [How much she knows](#how-much-she-knows) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.3** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [The evidence](#the-evidence) · [How much she knows](#how-much-she-knows) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## Read this first
 
@@ -120,6 +120,12 @@ Charts for the whole street, two houses side by side, and nine trophies. The tro
 ### HER NOVEL
 
 She's writing a novel about the neighbours. It's 23 stories of pure fiction. She says so herself.
+
+### Her lights
+
+The 6 lights under the arrows are her street, one window for each house she hears. Each window is lit by how much money she thinks is in there: red for broke, orange for middling, gold for loaded. A new house blinks its window white, and each fact on an evidence card lights the next one. The house she's talking about glows.
+
+The 3 lights by the buttons are Karen herself. They take her mood colour and flick with every letter she says. **LIGHTS** in her menu switches them off.
 
 ### Buttons
 

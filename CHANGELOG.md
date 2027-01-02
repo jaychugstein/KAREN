@@ -1,5 +1,10 @@
 # What's new
 
+## 1.3
+- New lights. The 6 under the arrows are her street: one window for each house she hears, red for broke up to gold for loaded. A new house blinks its window white, and each fact on an evidence card lights the next one.
+- The 3 by the buttons are Karen: her mood colour, flicking with every letter she says.
+- The house she's talking about glows. When she laughs it skips down the street, and when she's mad the whole street goes red.
+
 ## 1.2
 - The evidence card. Before she starts on a house, up to five hard facts come up one at a time: the router, how long it's been on, the lock, the gadgets, the best thing they own, their signal, their channel and their money score.
 - Every roast hangs on a real fact, and the bar over her bubble shows which one, like AWAKE 393 DAYS or 5 TVs.
