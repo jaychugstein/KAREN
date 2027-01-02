@@ -216,11 +216,11 @@ static const char *const AB[][6] = { { "Karen only LISTENS.", "Routers, gadgets 
 static void draw_about_(void) { char b[24]; snprintf(b, sizeof b, "HOW SHE KNOWS  %d/3", s_about + 1); bar_(b, 0, 128); for (int i = 0; i < 6; i++) T(AB[s_about][i], 5, 13 + i * 8 + (i > 5), 1); }
 
 // ---------------------------------------------------------------- the lights
-// The POOM's lights are two groups. The 6 under the arrows sit in steps (light 0 on top, 1 and 2 under it, 3, 4 and 5
+// The POOM's lights are two groups. The 6 under the arrows sit in steps (light 0 on top, 1 and 4 under it, 2, 3 and 5
 // along the bottom): they're her STREET, six windows, one for each house she's heard, lit by how much money she thinks
 // is in there. The 3 up by the buttons (6 and 7 side by side, 8 under 7) are KAREN: her mood colour, and her mouth,
 // flickering with every word she types. A new house pops its window white; each fact on an evidence card clicks one on.
-static const uint8_t WIN_[6] = { 3, 4, 5, 1, 2, 0 };      // which light is which window: the bottom row first, then up the steps
+static const uint8_t WIN_[6] = { 2, 3, 5, 1, 4, 0 };      // which light is which window: the bottom row first, then up the steps
 static const uint8_t MOODC_[][3] = { {210, 20, 120}, {210, 80, 20}, {255, 0, 0}, {255, 190, 0}, {230, 40, 90}, {120, 0, 230}, {0, 60, 230} };
 static void money_c_(int rich, int *c) { const float k = (rich < 1 ? 1 : rich > 100 ? 100 : rich) / 100.f; c[0] = 255; c[1] = (int)(10 + 210 * k); c[2] = (int)(60 * k * k * k); }      // broke is red, middling is orange, loaded is gold
 static float tri_(uint32_t ms, uint32_t per) { const uint32_t p = ms % per; return p < per / 2 ? p * 2.f / per : 2 - p * 2.f / per; }
@@ -251,7 +251,7 @@ static void lights_(void)
         else if (m == MOOD_LAUGH) { const int k = s_ms / 110 % 6; PUTL(WIN_[k], 255, 190, 0, .9f); }      // heh heh, skipping down the street
         else if (m == MOOD_MAD) for (int i = 0; i < 6; i++) PUTL(i, 255, 0, 0, .12f + .3f * tri_(s_ms, 700));      // the whole street goes red
         else if (m == MOOD_SAD) for (int i = 0; i < 6; i++) PUTL(i, 0, 60, 230, .14f * (1 - a / 4000.f));
-        else if (m == MOOD_SIDE) { const uint8_t P[4] = { 0, 2, 4, 2 }; PUTL(P[s_ms / 650 % 4], 120, 0, 230, .8f); }      // a peek here, a peek there
+        else if (m == MOOD_SIDE) { const uint8_t P[4] = { 0, 4, 3, 4 }; PUTL(P[s_ms / 650 % 4], 120, 0, 230, .8f); }      // a peek here, a peek there
         break; }
     case STREET: case FILE_: { const int q = s_at == FILE_ ? s_file : s_sel < s_on ? s_ord[s_sel] : -1; for (int i = 0; i < 6 && i < K.nh; i++) { int c[3]; money_c_(brain_sure(i) ? K.h[i].rich : 30, c); PUTL(WIN_[i], c[0], c[1], c[2], i == q ? .9f : .12f); } break; }
     case VS_: { int c[3]; if (s_va < K.nh) { money_c_(K.h[s_va].rich, c); for (int i = 0; i < 3; i++) PUTL(WIN_[i], c[0], c[1], c[2], .8f); } if (s_vb < K.nh) { money_c_(K.h[s_vb].rich, c); for (int i = 3; i < 6; i++) PUTL(WIN_[i], c[0], c[1], c[2], .8f); } break; }      // one house along the bottom, the other up the steps

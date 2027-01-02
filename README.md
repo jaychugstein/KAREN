@@ -16,7 +16,7 @@ Karen is a rude little neighbour who lives in your [POOM](https://github.com/The
   <img src="pictures/show.gif" alt="The street slides to a big house with a hot tub, a car and solar panels. Karen says: Hot tub at The Hendersons. Richard had one that sat twelve. My second husband. It never had twelve people in it. It had TWO. I wasn't one of them. That's how I got a lawyer.">
 </p>
 
-**Version 1.3** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [The evidence](#the-evidence) · [How much she knows](#how-much-she-knows) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
+**Version 1.3.1** · [Read this first](#read-this-first) · [Meet Karen](#meet-karen) · [The evidence](#the-evidence) · [How much she knows](#how-much-she-knows) · [What she works out](#what-she-works-out) · [Around the app](#around-the-app) · [Leave her on](#leave-her-on) · [Put it on your POOM](#put-it-on-your-poom) · [Questions](#questions)
 
 ## Read this first
 

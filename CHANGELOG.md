@@ -1,5 +1,8 @@
 # What's new
 
+## 1.3.1
+- The lights under the arrows are in the right places now. Three of the six were mixed up, so her street was out of order. Now the houses run along the bottom, then up the steps.
+
 ## 1.3
 - New lights. The 6 under the arrows are her street: one window for each house she hears, red for broke up to gold for loaded. A new house blinks its window white, and each fact on an evidence card lights the next one.
 - The 3 by the buttons are Karen: her mood colour, flicking with every letter she says.
